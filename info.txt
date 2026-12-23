@@ -1,0 +1,15 @@
+in4me — profile setup template
+==============================
+
+1. Date of birth ........ YYYY-MM-DD
+2. Time of birth ......... HH:MM (24h), or leave unknown
+3. Time precision ....... exact / minute / hour / unknown
+4. Birth city and country
+5. IANA timezone at birth
+6. Decimal-degree birth latitude and longitude
+7. Display name or pseudonym
+8. Current name if the numerology profile should use it
+9. Sex assigned at birth (optional; only if the BaZi option in use requires it)
+
+Use unknown when a value is unknown. Do not guess a birth time. The user may use a
+pseudonym. Keep all profile information in the local, ignored birth.json file.

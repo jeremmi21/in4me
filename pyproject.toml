@@ -1,0 +1,7 @@
+[project]
+name = "in4me"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "kerykeion>=6.1.0",
+]

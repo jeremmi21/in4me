@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>0001 · Reading a placement</title>
+<link rel="stylesheet" href="../assets/course.css">
+</head>
+<body>
+<div class="wrap">
+
+  <div class="crumbs">
+    <a href="../../#/read">in4me</a> / <a href="../">teach</a> / lesson 0001
+  </div>
+
+  <h1>Reading a placement</h1>
+  <p class="lede">One skill: take a line like <span class="mono">Mars in Libra, tenth house</span>
+    and say what each part contributes — without opening the app.</p>
+
+  <h2>1 · A placement is three things</h2>
+  <p>Every astrological line stacks three contributions. They are not synonyms, and the order you
+    read them in is the order they act in.</p>
+  <p><strong>The planet is the function.</strong> Mars is the capacity to act — to start, push,
+    and keep pushing. It is not anger; anger is one output.</p>
+  <p><strong>The sign is the manner.</strong> Libra acts by weighing, which is why the same Mars
+    looks hesitant in one chart and precise in another. The function is unchanged; the handling
+    of it is not.</p>
+  <p><strong>The house is the arena.</strong> The tenth house is public standing. Mars there acts
+    in front of people, in the part of life that gets judged.</p>
+
+  <div class="example">
+    <b>Mars in Libra, tenth house</b> — the capacity to act, handled by weighing, exercised in
+    public. The sentence you can say out loud: <em>this person acts by balancing consequences,
+    and does it where it is seen.</em>
+  </div>
+
+  <h2>2 · Why the order matters</h2>
+  <p>Read the sign first and you get a personality description. Read the planet first and you get
+    a mechanism. Classical practice starts from what a planet <em>does</em>; the sign qualifies it.
+    Ptolemy treats the planets as the active bodies and the signs as the conditions they pass
+    through — which is why <em>Mars in Libra</em> is not "a Libra" with a temper.</p>
+
+  <h2>3 · The mistake this prevents</h2>
+  <p>"Libra is indecisive" is a sentence about a sign used as if it were a sentence about a
+    person. Weighing is the operation; deciding late is the cost of performing it. Once the
+    layers are separated, you can say which one is being described — and disagree with it.</p>
+
+  <h2>Check yourself</h2>
+  <p>Four questions. Answer from memory; the feedback explains, it does not just mark.</p>
+
+  <div class="quiz" id="quiz">
+    <div class="q">
+      <p class="q-text">In <span class="mono">Mars in Libra, tenth house</span>, what does Libra contribute?</p>
+      <div class="opts">
+        <button class="opt" data-correct="false">the function of acting</button>
+        <button class="opt" data-correct="true">the manner of acting</button>
+        <button class="opt" data-correct="false">the arena of acting</button>
+      </div>
+      <p class="feedback" data-for="sign"></p>
+    </div>
+
+    <div class="q">
+      <p class="q-text">What does the tenth house contribute?</p>
+      <div class="opts">
+        <button class="opt" data-correct="false">the manner of weighing</button>
+        <button class="opt" data-correct="true">the arena of standing</button>
+        <button class="opt" data-correct="false">the function of identity</button>
+      </div>
+      <p class="feedback" data-for="house"></p>
+    </div>
+
+    <div class="q">
+      <p class="q-text">When reading a placement, you start with…</p>
+      <div class="opts">
+        <button class="opt" data-correct="true">the planet involved</button>
+        <button class="opt" data-correct="false">the aspect involved</button>
+        <button class="opt" data-correct="false">the house involved</button>
+      </div>
+      <p class="feedback" data-for="order"></p>
+    </div>
+
+    <div class="q">
+      <p class="q-text">A clause that repeats across entries is…</p>
+      <div class="opts">
+        <button class="opt" data-correct="false">a sign of strong writing</button>
+        <button class="opt" data-correct="false">the evidence of shared meaning</button>
+        <button class="opt" data-correct="true">a template, not an idea</button>
+      </div>
+      <p class="feedback" data-for="dup"></p>
+    </div>
+
+    <p class="score" id="score"></p>
+  </div>
+
+  <h2>Primary source</h2>
+  <p class="source">Ptolemy, <em>Tetrabiblos</em>, Book I, trans. F. E. Robbins (Loeb, 1940) —
+    <a href="https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Ptolemy/Tetrabiblos/home.html">full text at LacusCurtius</a>.
+    Read I.4–I.5 on the planets and I.8 on the signs before the next lesson.</p>
+
+  <h2>Reference</h2>
+  <p><a href="../reference/glossary.html">The glossary</a> — every term with its definition,
+    history and the common confusion, in one printable page.</p>
+
+  <p class="ask">Ask your teacher. Anything unclear in this lesson is a question away: bring the
+    sentence you could not say out loud and it will be walked through in the app.</p>
+
+</div>
+
+<script>
+const feedback = {
+  sign: "Right: the sign is the manner. Libra does not change what Mars does, only how it is handled.",
+  house: "Right: the house is the arena. The tenth is where the acting is seen and judged.",
+  order: "Right: planet first. The function tells you what is happening; the sign only tells you how.",
+  dup: "Right: repetition is the mark of a template. It tells you the generator wrote it, not that the idea is important.",
+};
+let answered = 0, correct = 0;
+
+document.querySelectorAll(".q").forEach((q) => {
+  q.querySelectorAll(".opt").forEach((button) => {
+    button.addEventListener("click", () => {
+      if (q.dataset.done) return;
+      q.dataset.done = "1";
+      const ok = button.dataset.correct === "true";
+      button.classList.add(ok ? "right" : "wrong");
+      if (!ok) {
+        const right = q.querySelector('.opt[data-correct="true"]');
+        if (right) right.classList.add("right");
+      }
+      const note = q.querySelector(".feedback");
+      const key = note?.dataset.for;
+      note.textContent = (ok ? "" : "Not quite. ") + (feedback[key] || "");
+      answered++;
+      if (ok) correct++;
+      const score = document.getElementById("score");
+      if (score) score.textContent = answered === 4 ? `${correct} of 4 on first attempt.` : "";
+    });
+  });
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+{
+  "name": "Example Person",
+  "date": "1990-01-15",
+  "time": "12:00",
+  "time_precision": "unknown",
+  "city": "London",
+  "nation": "United Kingdom",
+  "tz": "Europe/London",
+  "lat": 51.5072,
+  "lng": -0.1276
+}

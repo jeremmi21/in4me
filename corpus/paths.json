@@ -1,0 +1,66 @@
+{
+  "_note": "Paths are orders over terms. A step is a term id, a gate number, or a reading id. Notes say why this step comes here and what it points at in this chart.",
+  "paths": [
+    {
+      "id": "start",
+      "title": "Start here: the chart in fifteen minutes",
+      "subtitle": "the seven things that carry the most weight, in the order they make sense",
+      "steps": [
+        {"term": "sun", "note": "the life being lived — here, Libra in the tenth house"},
+        {"term": "moon", "note": "what is required and remembered — Taurus in the fifth"},
+        {"term": "libra", "note": "the sign doing most of the work in this chart: four placements and the Midheaven"},
+        {"term": "house-10", "note": "why public standing is the arena"},
+        {"term": "aspect-conjunction", "note": "Sun, Mercury and Mars sit within degrees of each other — read the aspect before the planets"},
+        {"term": "saturn", "note": "the counterweight: limits served through partnership, in Cancer"},
+        {"term": "house-7", "note": "the arena Saturn works in"}
+      ]
+    },
+    {
+      "id": "signs",
+      "title": "The signs, in order",
+      "subtitle": "twelve steps from Aries to Pisces — the alphabet every other entry borrows",
+      "steps": [
+        {"term": "aries", "note": "where the zodiac begins, and why it begins there"},
+        {"term": "taurus", "note": "the second equinox sign, and what settling costs"},
+        {"term": "gemini", "note": "the exchange, not either account"},
+        {"term": "cancer", "note": "shelter built at the top of the year"},
+        {"term": "leo", "note": "the Sun's own sign"},
+        {"term": "virgo", "note": "the harvest made usable"},
+        {"term": "libra", "note": "the instrument, and the equinox that moved"},
+        {"term": "scorpio", "note": "the descent before intensity was a value"},
+        {"term": "sagittarius", "note": "the aim inherited from the figure"},
+        {"term": "capricorn", "note": "the hybrid that cannot both be right"},
+        {"term": "aquarius", "note": "the vessel, not the water"},
+        {"term": "pisces", "note": "the age that is always ending"}
+      ]
+    },
+    {
+      "id": "bodygraph",
+      "title": "The bodygraph without the mysticism",
+      "subtitle": "nine centres, five types, six authorities — read in the order they cause each other",
+      "steps": [
+        {"term": "sacral", "note": "the engine: defined here, which is what makes this a Generator"},
+        {"term": "generator", "note": "the type that follows from the engine being defined"},
+        {"term": "solar_plexus", "note": "also defined, and closer to the decision than the Sacral"},
+        {"term": "emotional-authority", "note": "so decisions have a wave, not a moment"},
+        {"term": "spleen", "note": "the other awareness: instant, quiet, safety"},
+        {"term": "throat", "note": "nothing below reaches it — hence Generator, not Manifesting Generator"},
+        {"gate": 18, "note": "the gate on the conscious Sun: correction as a service"},
+        {"term": "head", "note": "the only open centre: other people's questions arrive uninvited"}
+      ]
+    },
+    {
+      "id": "money",
+      "title": "Money and cost",
+      "subtitle": "four systems answering one question in four vocabularies",
+      "steps": [
+        {"term": "house-2", "note": "what is actually yours — Aquarius on the cusp"},
+        {"term": "house-8", "note": "what is pooled and what is lost — Venus and Selena in Leo"},
+        {"term": "venus", "note": "how worth is assigned at all"},
+        {"term": "number-8", "note": "the life path: consequence, cost, administration"},
+        {"term": "metal", "note": "BaZi's strongest and unfavourable element: refinement over-supplied"},
+        {"term": "arcana-6", "note": "Lovers at the right of the matrix: value decided relationally"}
+      ]
+    }
+  ]
+}

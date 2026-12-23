@@ -1,0 +1,5 @@
+in4me
+http://localhost:5180/
+
+Double-click serve.bat to start "dev" and open it.
+Closing its window stops the dev server.

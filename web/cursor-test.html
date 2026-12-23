@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>cursor test</title>
+<style>
+  :root { --pink: #ff4a8d; --rule: #e6e6e3; }
+  body { margin: 0; font-family: system-ui, sans-serif; color: #1b1a17; background: #fff; }
+  .wrap { max-width: 620px; margin: 0 auto; padding: 44px 24px 80px; }
+  h1 { font-size: 24px; margin: 0 0 6px; font-weight: 600; }
+  p { line-height: 1.6; color: #57534b; margin: 0 0 18px; }
+  .modes { display: flex; gap: 10px; flex-wrap: wrap; margin: 18px 0 26px; }
+  button { font: inherit; font-size: 13px; padding: 7px 12px; border: 1px solid var(--rule); background: #fff; border-radius: 999px; }
+  button[aria-pressed="true"] { border-color: var(--pink); color: var(--pink); }
+  .meter { font-variant-numeric: tabular-nums; font-size: 13px; color: #57534b; border-top: 1px solid var(--rule); padding-top: 14px; }
+  .meter b { color: #1b1a17; font-weight: 600; }
+  .swatch { display: grid; place-items: center; height: 160px; border: 1px solid var(--rule); margin: 0 0 22px; border-radius: 4px; }
+  a { color: #92703c; }
+
+  body.m-native, body.m-native a, body.m-native button { cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='6' height='6'%3E%3Ccircle cx='3' cy='3' r='3' fill='%23ff4a8d'/%3E%3C/svg%3E") 3 3, auto; }
+  body.m-native:active, body.m-native:active button { cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='8' height='8'%3E%3Ccircle cx='4' cy='4' r='4' fill='%23ff4a8d'/%3E%3C/svg%3E") 4 4, auto; }
+  body.m-none, body.m-none a { cursor: none; }
+  body.m-dom, body.m-dom a { cursor: none; }
+  body.m-canvas, body.m-canvas a { cursor: none; }
+  .dot { position: fixed; top: 0; left: 0; width: 6px; height: 6px; margin: -3px 0 0 -3px; border-radius: 50%; background: var(--pink); pointer-events: none; z-index: 9; }
+  canvas.layer { position: fixed; inset: 0; pointer-events: none; z-index: 9; }
+</style>
+</head>
+<body class="m-native">
+<div class="wrap">
+  <h1>cursor test</h1>
+  <p>Pick a mode, then move the pointer slowly across the text and the box. The mode that never blinks is the one this machine can draw. The meter counts animation frames longer than 20&nbsp;ms — a jumpy number means the browser is dropping frames, not that the dot is wrong.</p>
+
+  <div class="modes">
+    <button data-mode="native" aria-pressed="true">native image</button>
+    <button data-mode="canvas">canvas dot</button>
+    <button data-mode="dom">dom dot</button>
+    <button data-mode="none">system arrow</button>
+  </div>
+
+  <div class="swatch"><span>move the pointer here</span></div>
+
+  <p class="meter">frames: <b id="frames">0</b> · dropped &gt;20ms: <b id="drops">0</b> · worst: <b id="worst">0</b> ms · <b id="fps">0</b> fps</p>
+  <p><a href="./">back to in4me</a></p>
+</div>
+
+<script>
+const body = document.body;
+let dot = null, canvas = null, raf = 0, x = innerWidth / 2, y = innerHeight / 2, tx = x, ty = y;
+
+function clearArtifacts() {
+  if (dot) dot.remove(), dot = null;
+  if (canvas) canvas.remove(), canvas = null, ctx = null;
+  cancelAnimationFrame(raf);
+  raf = 0;
+}
+let ctx = null;
+
+function setMode(mode) {
+  clearArtifacts();
+  body.className = "m-" + mode;
+  for (const b of document.querySelectorAll("button")) b.setAttribute("aria-pressed", String(b.dataset.mode === mode));
+
+  if (mode === "dom") {
+    dot = document.createElement("div"); dot.className = "dot"; document.body.appendChild(dot);
+    const loop = () => { x += (tx - x) * 0.4; y += (ty - y) * 0.4; dot.style.translate = x + "px " + y + "px"; raf = requestAnimationFrame(loop); };
+    loop();
+  }
+  if (mode === "canvas") {
+    canvas = document.createElement("canvas"); canvas.className = "layer";
+    canvas.width = innerWidth; canvas.height = innerHeight;
+    document.body.appendChild(canvas); ctx = canvas.getContext("2d");
+    let lx = -99, ly = -99;
+    const loop = () => {
+      x += (tx - x) * 0.4; y += (ty - y) * 0.4;
+      ctx.clearRect(lx - 12, ly - 12, 24, 24);
+      ctx.beginPath(); ctx.arc(x, y, 3, 0, Math.PI * 2); ctx.fillStyle = "#ff4a8d"; ctx.fill();
+      lx = x; ly = y; raf = requestAnimationFrame(loop);
+    };
+    loop();
+  }
+}
+
+addEventListener("pointermove", (e) => { tx = e.clientX; ty = e.clientY; }, { passive: true });
+
+// jank meter
+let frames = 0, drops = 0, worst = 0, last = performance.now(), since = last;
+function tick(now) {
+  const dt = now - last; last = now;
+  if (dt > 20) drops++;
+  if (dt > worst) worst = dt;
+  frames++;
+  if (now - since > 500) {
+    document.getElementById("frames").textContent = frames;
+    document.getElementById("drops").textContent = drops;
+    document.getElementById("worst").textContent = Math.round(worst);
+    document.getElementById("fps").textContent = Math.round(frames * 1000 / (now - since));
+    frames = 0; drops = 0; worst = 0; since = now;
+  }
+  requestAnimationFrame(tick);
+}
+requestAnimationFrame(tick);
+
+for (const b of document.querySelectorAll("button")) b.addEventListener("click", () => setMode(b.dataset.mode));
+setMode("native");
+</script>
+</body>
+</html>

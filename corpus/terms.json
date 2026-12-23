@@ -1,0 +1,1622 @@
+{
+  "_schema": {
+    "id": "stable slug",
+    "kind": "sign | house | gate | centre | authority | type | point | number | arcana",
+    "title": "display name",
+    "definition": "what it is, plain",
+    "lineage": "where the idea comes from",
+    "not": "the nearest confusion, refused",
+    "provenance": "sourced | gloss",
+    "source_note": "citation, or what kind of gloss this is",
+    "match": "how to find this term's appearances in the chart"
+  },
+  "terms": [
+    {
+      "id": "aries",
+      "kind": "sign",
+      "title": "Aries",
+      "definition": "The first sign: the part of the zodiac that starts before permission is given and finds out what a thing is by pushing it.",
+      "lineage": "The ram is Babylonian before it is Greek — the hired man of the Mul.Apin tablets became the ram with the golden fleece. Aries held the spring equinox when the tropical zodiac was fixed, which is why the zodiac still begins there even though precession has moved the equinox into Pisces.",
+      "not": "Not aggression as a temperament. The push is how the sign tests whether something is real; it stops when the answer arrives.",
+      "provenance": "gloss",
+      "source_note": "Sign imagery and domicile history are standard; the behavioural sentence is an interpretation.",
+      "match": {
+        "suffix": ".sign",
+        "value": "Ari"
+      }
+    },
+    {
+      "id": "taurus",
+      "kind": "sign",
+      "title": "Taurus",
+      "definition": "The second sign: what settles, keeps, and trusts only what has weight and can be held.",
+      "lineage": "The bull is the Babylonian Bull of Heaven, a figure of fertility and fixed power; the Greeks set the Pleiades and Hyades on its back. Taurus was the equinox sign in the second millennium BCE, which is why so many ancient calendars open with the bull.",
+      "not": "Not stubbornness. Keeping is the function; the fault is keeping something after it has stopped being worth the weight.",
+      "provenance": "gloss",
+      "source_note": "Sign imagery and domicile history are standard; the behavioural sentence is an interpretation.",
+      "match": {
+        "suffix": ".sign",
+        "value": "Tau"
+      }
+    },
+    {
+      "id": "gemini",
+      "kind": "sign",
+      "title": "Gemini",
+      "definition": "The third sign: what collects and trades information, and lives in the exchange rather than in either account.",
+      "lineage": "The twins are Castor and Pollux, the Dioscuri — one mortal, one immortal, which is the whole point of the pair. Babylonian lists already call them the Great Twins. The sign has never been about depth of feeling; it is about the traffic between two things.",
+      "not": "Not lying. The sign moves between accounts because it genuinely holds both; the fault is leaving before one is chosen.",
+      "provenance": "gloss",
+      "source_note": "Sign imagery and domicile history are standard; the behavioural sentence is an interpretation.",
+      "match": {
+        "suffix": ".sign",
+        "value": "Gem"
+      }
+    },
+    {
+      "id": "cancer",
+      "kind": "sign",
+      "title": "Cancer",
+      "definition": "The fourth sign: what protects what is close, remembers everything, and builds shelter.",
+      "lineage": "The crab appears late in Mesopotamian lists as a crayfish; the Greeks fixed it as the crab that pinched Heracles. Cancer held the summer solstice in classical times, so the sign marks the point where the sun turns back — the house built at the top of the year.",
+      "not": "Not timidity. Shelter is built aggressively; the fault is a wall that no longer has a door.",
+      "provenance": "gloss",
+      "source_note": "Sign imagery and domicile history are standard; the behavioural sentence is an interpretation.",
+      "match": {
+        "suffix": ".sign",
+        "value": "Can"
+      }
+    },
+    {
+      "id": "leo",
+      "kind": "sign",
+      "title": "Leo",
+      "definition": "The fifth sign: what puts the self on show and needs it seen and received.",
+      "lineage": "The lion is the Babylonian Great Lion and the Nemean lion of Heracles; Egyptian texts place the sun at the lion's heart at the summer solstice. Leo is the Sun's own sign in the traditional scheme — the only one it rules.",
+      "not": "Not vanity. The showing is an offer; the fault is performing to an empty room and calling it applause.",
+      "provenance": "gloss",
+      "source_note": "Sign imagery and domicile history are standard; the behavioural sentence is an interpretation.",
+      "match": {
+        "suffix": ".sign",
+        "value": "Leo"
+      }
+    },
+    {
+      "id": "virgo",
+      "kind": "sign",
+      "title": "Virgo",
+      "definition": "The sixth sign: what refines and corrects until a thing actually works.",
+      "lineage": "The maiden is older than the Greek Demeter image: Babylonian lists know the Furrow, the field ready for harvest, and the sign's brightest star is Spica, an ear of wheat. Virgo was never primarily about purity; it is about the harvest being usable.",
+      "not": "Not perfectionism. The correction serves the work; the fault is correcting the work instead of finishing it.",
+      "provenance": "gloss",
+      "source_note": "Sign imagery and domicile history are standard; the behavioural sentence is an interpretation.",
+      "match": {
+        "suffix": ".sign",
+        "value": "Vir"
+      }
+    },
+    {
+      "id": "libra",
+      "kind": "sign",
+      "title": "Libra",
+      "definition": "The seventh sign: what decides by weighing, and therefore decides late.",
+      "lineage": "The scales are a Roman image laid over a Greek constellation called the Claws of the Scorpion; the sign only became a pair of scales in the Latin centuries. It marks the autumn equinox, and it is the only sign represented by an instrument rather than a creature.",
+      "not": "Not indecision. Weighing is the operation; the fault is continuing to weigh after the answer exists.",
+      "provenance": "gloss",
+      "source_note": "Sign imagery and domicile history are standard; the behavioural sentence is an interpretation.",
+      "match": {
+        "suffix": ".sign",
+        "value": "Lib"
+      }
+    },
+    {
+      "id": "scorpio",
+      "kind": "sign",
+      "title": "Scorpio",
+      "definition": "The eighth sign: what goes under the surface and wants what has not been handed over.",
+      "lineage": "The scorpion is Babylonian, GÍR.TAB, a figure of the underworld and of the sting that ends the year. In Hellenistic practice the sign governed death and inheritance long before it governed intensity of feeling.",
+      "not": "Not secrecy for its own sake. The descent is toward what is real; the fault is treating every surface as a lie.",
+      "provenance": "gloss",
+      "source_note": "Sign imagery and domicile history are standard; the behavioural sentence is an interpretation.",
+      "match": {
+        "suffix": ".sign",
+        "value": "Sco"
+      }
+    },
+    {
+      "id": "sagittarius",
+      "kind": "sign",
+      "title": "Sagittarius",
+      "definition": "The ninth sign: what stretches toward meaning, the far account, and the larger story.",
+      "lineage": "The archer is a centaur — Babylonian PA.BIL.SAG — whom the Greeks identified variously with Cheiron and with a hunter. The arrow points at the Scorpion's heart: the aim is inherited from the figure, not chosen by it.",
+      "not": "Not optimism. The reach is toward an account that holds; the fault is confusing a bigger story with a truer one.",
+      "provenance": "gloss",
+      "source_note": "Sign imagery and domicile history are standard; the behavioural sentence is an interpretation.",
+      "match": {
+        "suffix": ".sign",
+        "value": "Sag"
+      }
+    },
+    {
+      "id": "capricorn",
+      "kind": "sign",
+      "title": "Capricorn",
+      "definition": "The tenth sign: what builds slowly, plans in decades, and refuses to be rushed.",
+      "lineage": "The goat-fish is Babylonian SUḪUR.MÁŠ, a composite of land and water, and it held the winter solstice when the zodiac was fixed. The Greeks kept the hybrid, which is why the sign is drawn as two animals that cannot both be right.",
+      "not": "Not coldness. The build is the care; the fault is treating a delay as a decision.",
+      "provenance": "gloss",
+      "source_note": "Sign imagery and domicile history are standard; the behavioural sentence is an interpretation.",
+      "match": {
+        "suffix": ".sign",
+        "value": "Cap"
+      }
+    },
+    {
+      "id": "aquarius",
+      "kind": "sign",
+      "title": "Aquarius",
+      "definition": "The eleventh sign: what stands outside the room and redesigns it from there.",
+      "lineage": "The water-bearer is Babylonian, the figure whose bucket floods the sky at the worst season; the Greeks made him Ganymede, cupbearer to the gods. The sign has always been about the vessel and what it pours, not about the water.",
+      "not": "Not detachment. Standing outside is a position from which to see; the fault is never coming back in to build it.",
+      "provenance": "gloss",
+      "source_note": "Sign imagery and domicile history are standard; the behavioural sentence is an interpretation.",
+      "match": {
+        "suffix": ".sign",
+        "value": "Aqu"
+      }
+    },
+    {
+      "id": "pisces",
+      "kind": "sign",
+      "title": "Pisces",
+      "definition": "The twelfth sign: what dissolves edges and takes in whatever is around it.",
+      "lineage": "The two fishes are Babylonian, tied by a cord — the knot is part of the constellation's shape, not decoration. Pisces has held the spring equinox for the last two thousand years of precession, which is why the age named for it is always ending.",
+      "not": "Not weakness. Absorption is the operation; the fault is taking in what was never yours to carry.",
+      "provenance": "gloss",
+      "source_note": "Sign imagery and domicile history are standard; the behavioural sentence is an interpretation.",
+      "match": {
+        "suffix": ".sign",
+        "value": "Pis"
+      }
+    },
+    {
+      "id": "house-1",
+      "kind": "house",
+      "title": "The first house",
+      "definition": "The house of the body and the manner of arriving: what people meet first.",
+      "lineage": "Hellenistic astrologers called it the Horoscope — hōroskopos, the hour-marker — because the degree rising at birth fixed the whole chart. Ptolemy named it the Helm, the point from which the ship is steered.",
+      "not": "Not personality in full. It is the surface the rest is read from, not the contents.",
+      "provenance": "gloss",
+      "source_note": "House names and classical assignments are standard history; the behavioural sentence is an interpretation.",
+      "match": {
+        "matches": [
+          {
+            "key": "astro.house.1.cusp"
+          },
+          {
+            "suffix": ".house",
+            "value": "First_House"
+          }
+        ]
+      }
+    },
+    {
+      "id": "house-2",
+      "kind": "house",
+      "title": "The second house",
+      "definition": "What is actually yours: resources, money, and the things that can be counted.",
+      "lineage": "Greek practice called these ta hyparchonta — the things already belonging to you — and the house described substance rather than income. The link to money is ancient; the link to self-worth is modern.",
+      "not": "Not earnings as effort. Effort is the sixth house; this is what remains yours once it is earned.",
+      "provenance": "gloss",
+      "source_note": "House names and classical assignments are standard history; the behavioural sentence is an interpretation.",
+      "match": {
+        "matches": [
+          {
+            "key": "astro.house.2.cusp"
+          },
+          {
+            "suffix": ".house",
+            "value": "Second_House"
+          }
+        ]
+      }
+    },
+    {
+      "id": "house-3",
+      "kind": "house",
+      "title": "The third house",
+      "definition": "The near world: speech, siblings, short journeys, and the traffic of daily information.",
+      "lineage": "Hellenistic texts call it the house of Brethren, and it governed letters and messengers long before communication technology existed. The Moon rejoiced here, which is why the house is restless rather than deep.",
+      "not": "Not intelligence. It describes the movement of information, not its quality.",
+      "provenance": "gloss",
+      "source_note": "House names and classical assignments are standard history; the behavioural sentence is an interpretation.",
+      "match": {
+        "matches": [
+          {
+            "key": "astro.house.3.cusp"
+          },
+          {
+            "suffix": ".house",
+            "value": "Third_House"
+          }
+        ]
+      }
+    },
+    {
+      "id": "house-4",
+      "kind": "house",
+      "title": "The fourth house",
+      "definition": "The private base: home, roots, and what the family leaves behind.",
+      "lineage": "The lowest point of the chart, beneath the horizon — the underground. Hellenistic authors assigned it parents and ancestry, the Roman tradition added property, and the reading as home is later and partial.",
+      "not": "Not the mother specifically. Splitting the fourth as mother and the tenth as father is a twentieth-century convention.",
+      "provenance": "gloss",
+      "source_note": "House names and classical assignments are standard history; the behavioural sentence is an interpretation.",
+      "match": {
+        "matches": [
+          {
+            "key": "astro.house.4.cusp"
+          },
+          {
+            "suffix": ".house",
+            "value": "Fourth_House"
+          }
+        ]
+      }
+    },
+    {
+      "id": "house-5",
+      "kind": "house",
+      "title": "The fifth house",
+      "definition": "Play, creation, romance, children: what is made for its own sake.",
+      "lineage": "Hellenistic practice called it the house of Good Fortune, the place of pleasure and of children. It was a favourable house long before creativity became a value worth naming.",
+      "not": "Not sex as such. The fifth is the pleasure of making; the eighth is what is shared.",
+      "provenance": "gloss",
+      "source_note": "House names and classical assignments are standard history; the behavioural sentence is an interpretation.",
+      "match": {
+        "matches": [
+          {
+            "key": "astro.house.5.cusp"
+          },
+          {
+            "suffix": ".house",
+            "value": "Fifth_House"
+          }
+        ]
+      }
+    },
+    {
+      "id": "house-6",
+      "kind": "house",
+      "title": "The sixth house",
+      "definition": "Work, routine, health, and service: the daily maintenance of a life.",
+      "lineage": "Hellenistic authors named it Bad Fortune, the house of illness and servants, and it kept that low status for centuries. Reframing it as service and craft is modern and considerably kinder.",
+      "not": "Not career. Career is the tenth; the sixth is what the career costs in hours.",
+      "provenance": "gloss",
+      "source_note": "House names and classical assignments are standard history; the behavioural sentence is an interpretation.",
+      "match": {
+        "matches": [
+          {
+            "key": "astro.house.6.cusp"
+          },
+          {
+            "suffix": ".house",
+            "value": "Sixth_House"
+          }
+        ]
+      }
+    },
+    {
+      "id": "house-7",
+      "kind": "house",
+      "title": "The seventh house",
+      "definition": "The other person: partnership, contract, and the equal who mirrors.",
+      "lineage": "The setting point, opposite the Ascendant; some Hellenistic texts call it the Gate of Life because the Sun sets there. Marriage and open enemies were one topic in a culture where both were legal relations.",
+      "not": "Not romance as feeling. That is the fifth; the seventh is the agreement.",
+      "provenance": "gloss",
+      "source_note": "House names and classical assignments are standard history; the behavioural sentence is an interpretation.",
+      "match": {
+        "matches": [
+          {
+            "key": "astro.house.7.cusp"
+          },
+          {
+            "suffix": ".house",
+            "value": "Seventh_House"
+          }
+        ]
+      }
+    },
+    {
+      "id": "house-8",
+      "kind": "house",
+      "title": "The eighth house",
+      "definition": "What is shared and what ends: other people's resources, debt, inheritance, death.",
+      "lineage": "Hellenistic astrologers treated the eighth as an idle place, because it casts no aspect to the Ascendant. The association with death and inheritance is old; the modern reading of intimacy is an overlay.",
+      "not": "Not sex again. The eighth is what is pooled and what is lost, not what is enjoyed.",
+      "provenance": "gloss",
+      "source_note": "House names and classical assignments are standard history; the behavioural sentence is an interpretation.",
+      "match": {
+        "matches": [
+          {
+            "key": "astro.house.8.cusp"
+          },
+          {
+            "suffix": ".house",
+            "value": "Eighth_House"
+          }
+        ]
+      }
+    },
+    {
+      "id": "house-9",
+      "kind": "house",
+      "title": "The ninth house",
+      "definition": "The far view: meaning, travel, belief, and the account that still holds at a distance.",
+      "lineage": "Hellenistic practice assigned the ninth to the god — theos — and to divination, the reading of what lies beyond reach. Pilgrimage and long journeys follow from that, not the reverse.",
+      "not": "Not education as credentials. The ninth is what you believe after study, not the study itself.",
+      "provenance": "gloss",
+      "source_note": "House names and classical assignments are standard history; the behavioural sentence is an interpretation.",
+      "match": {
+        "matches": [
+          {
+            "key": "astro.house.9.cusp"
+          },
+          {
+            "suffix": ".house",
+            "value": "Ninth_House"
+          }
+        ]
+      }
+    },
+    {
+      "id": "house-10",
+      "kind": "house",
+      "title": "The tenth house",
+      "definition": "Public standing: what you are known for, and by whom.",
+      "lineage": "The Midheaven's place, the highest point a planet can reach above the horizon. For most of its history it described reputation and honour, not employment; the career reading is a twentieth-century overlay.",
+      "not": "Not the job. A tenth-house reading about a salary is reading the sixth by mistake.",
+      "provenance": "gloss",
+      "source_note": "House names and classical assignments are standard history; the behavioural sentence is an interpretation.",
+      "match": {
+        "matches": [
+          {
+            "key": "astro.house.10.cusp"
+          },
+          {
+            "suffix": ".house",
+            "value": "Tenth_House"
+          }
+        ]
+      }
+    },
+    {
+      "id": "house-11",
+      "kind": "house",
+      "title": "The eleventh house",
+      "definition": "Networks, friends, and the future being built with other people.",
+      "lineage": "Hellenistic authors called it the house of Good Spirit, Agathos Daimon, and it governed hopes and alliances. Friends were political before they were personal.",
+      "not": "Not popularity. The house describes alliances and their direction, not their count.",
+      "provenance": "gloss",
+      "source_note": "House names and classical assignments are standard history; the behavioural sentence is an interpretation.",
+      "match": {
+        "matches": [
+          {
+            "key": "astro.house.11.cusp"
+          },
+          {
+            "suffix": ".house",
+            "value": "Eleventh_House"
+          }
+        ]
+      }
+    },
+    {
+      "id": "house-12",
+      "kind": "house",
+      "title": "The twelfth house",
+      "definition": "Retreat, what is not seen, and the dissolution of the self's edges.",
+      "lineage": "Named the house of Bad Spirit, Kakos Daimon, and associated with hidden enemies and confinement. The later reading as spirituality is the same fact seen from the inside.",
+      "not": "Not bad luck. The house describes what operates out of sight, which is not the same as what harms.",
+      "provenance": "gloss",
+      "source_note": "House names and classical assignments are standard history; the behavioural sentence is an interpretation.",
+      "match": {
+        "matches": [
+          {
+            "key": "astro.house.12.cusp"
+          },
+          {
+            "suffix": ".house",
+            "value": "Twelfth_House"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gate-18",
+      "kind": "gate",
+      "title": "Gate 18 — Work on the Decayed",
+      "definition": "The gate that sees what has gone wrong with a structure and cannot leave it alone.",
+      "lineage": "Gate 18 is hexagram 18 of the I Ching, 蠱, traditionally read as repairing what has been spoiled — often by correcting an inherited fault. Human Design keeps the number and the theme and reads it as the behavioural circuit of correction. The Chinese hexagram is classical; the behavioural reading is Ra Uru Hu's, owned by Jovian Archive.",
+      "not": "Not criticism for its own sake. The correction is offered as a service to something that must keep working.",
+      "provenance": "gloss",
+      "source_note": "Hexagram identity and traditional theme are classical; the behavioural gloss is unsourced.",
+      "match": {
+        "contains": ".gate.",
+        "value": "18"
+      }
+    },
+    {
+      "id": "emotional-authority",
+      "kind": "authority",
+      "title": "Emotional authority",
+      "definition": "The Solar Plexus is defined, so decisions have a wave and a timing of their own.",
+      "lineage": "A Human Design term with no astrological equivalent. Ra Uru Hu's system assigns authority by which centre is defined and closest to the decision; the emotional wave is the whole basis of it.",
+      "not": "Not patience as a virtue. It is a mechanical fact: clarity does not exist at the moment of the question.",
+      "provenance": "gloss",
+      "source_note": "System term; description follows standard HD teaching, unsourced here.",
+      "match": {
+        "key": "hd.authority",
+        "value": "Emotional"
+      }
+    },
+    {
+      "id": "generator",
+      "kind": "type",
+      "title": "Generator",
+      "definition": "Sacral centre defined and no motor reaching the Throat: sustainable energy that switches on in response.",
+      "lineage": "One of four types in Human Design, defined by centre connectivity rather than by birth time alone. The vocabulary (respond, sacral, strategy) is Jovian Archive's.",
+      "not": "Not passive. Responding is an active operation; the prohibition is on initiating without a stimulus.",
+      "provenance": "gloss",
+      "source_note": "System term; definition summarised from standard HD teaching.",
+      "match": {
+        "key": "hd.type",
+        "value": "Generator"
+      }
+    },
+    {
+      "id": "selena",
+      "kind": "point",
+      "title": "Selena (White Moon)",
+      "definition": "A calculated point, not a body: read as the place where restoration arrives without a price.",
+      "lineage": "A modern esoteric point, absent from classical astrology and from the standard ephemeris. Different schools calculate it differently, which is why its position moves between sources.",
+      "not": "Not a planet and not observed. Treat the degree as conventional, not astronomical.",
+      "provenance": "gloss",
+      "source_note": "Point exists only in modern practice; calculation conventions differ.",
+      "match": {
+        "key": "astro.white_moon.sign"
+      }
+    },
+    {
+      "id": "aspect-conjunction",
+      "kind": "aspect",
+      "title": "Conjunction",
+      "definition": "Two planets at the same degree: co-presence with no distance between them.",
+      "lineage": "The oldest aspect, called synod by the Greeks and treated by Ptolemy as bodily application — the planets occupy one place. The modern reading as fusion is a psychological overlay on a positional fact.",
+      "not": "Not merging into one thing. Two functions sharing a door still act separately once through it.",
+      "provenance": "gloss",
+      "source_note": "The configuration and its classical character are standard; the psychological reading is modern.",
+      "match": {
+        "key_contains": "|conjunction"
+      }
+    },
+    {
+      "id": "aspect-sextile",
+      "kind": "aspect",
+      "title": "Sextile",
+      "definition": "Sixty degrees, two signs apart: support that exists but is not forced.",
+      "lineage": "One of Ptolemy's five configurations, drawn from the hexagon and given a mildly favourable character. It was read by sign relationship long before orbs were measured in degrees; the degree doctrine belongs to later, medieval practice.",
+      "not": "Not ease. A sextile is an opportunity that requires an act to become anything.",
+      "provenance": "gloss",
+      "source_note": "The configuration and its classical character are standard; the psychological reading is modern.",
+      "match": {
+        "key_contains": "|sextile"
+      }
+    },
+    {
+      "id": "aspect-square",
+      "kind": "aspect",
+      "title": "Square",
+      "definition": "Ninety degrees, three signs apart: two functions that block each other.",
+      "lineage": "The tetragonal configuration, considered malefic by the Hellenistic authors because the signs involved do not share gender or element. The stress is structural — right angles do not resolve into a circle.",
+      "not": "Not punishment. The obstruction is what forces a structure to be built; remove it and nothing gets made.",
+      "provenance": "gloss",
+      "source_note": "The configuration and its classical character are standard; the psychological reading is modern.",
+      "match": {
+        "key_contains": "|square"
+      }
+    },
+    {
+      "id": "aspect-trine",
+      "kind": "aspect",
+      "title": "Trine",
+      "definition": "One hundred and twenty degrees, four signs apart: two functions that flow into each other.",
+      "lineage": "The triangular configuration, the most favourable in Hellenistic practice, because the signs share element and gender. Its reputation as effortless is old; its reputation as unproductive is modern.",
+      "not": "Not a gift. Flow means no friction to learn from, which is why trines often go unnoticed.",
+      "provenance": "gloss",
+      "source_note": "The configuration and its classical character are standard; the psychological reading is modern.",
+      "match": {
+        "key_contains": "|trine"
+      }
+    },
+    {
+      "id": "aspect-opposition",
+      "kind": "aspect",
+      "title": "Opposition",
+      "definition": "One hundred and eighty degrees, six signs apart: two functions pulling to opposite ends of one line.",
+      "lineage": "The diametrical configuration, read as the setting of one planet against another across the chart's axis. Hellenistic texts treat it as adversarial; the modern reading of balance is a revaluation of the same geometry.",
+      "not": "Not conflict by necessity. The pair needs a third position, which is neither of them.",
+      "provenance": "gloss",
+      "source_note": "The configuration and its classical character are standard; the psychological reading is modern.",
+      "match": {
+        "key_contains": "|opposition"
+      }
+    },
+    {
+      "id": "sun",
+      "kind": "planet",
+      "title": "The Sun",
+      "definition": "The life being lived: identity, vitality, and what the rest of the chart is measured against.",
+      "lineage": "Helios drove a chariot; in Hellenistic practice the Sun was the native's life and honour, not the personality. The identification with the ego is modern.",
+      "not": "Not the personality. The Sun is the purpose a personality serves.",
+      "provenance": "gloss",
+      "source_note": "Planetary significations are standard; the behavioural sentence is an interpretation.",
+      "match": {
+        "key_regex": "^astro\\.sun\\.(sign|house)$"
+      }
+    },
+    {
+      "id": "moon",
+      "kind": "planet",
+      "title": "The Moon",
+      "definition": "Need, mood, and what the body remembers.",
+      "lineage": "Selene, and before her the Babylonian moon-god; the fastest body in the sky, which is why it governs change and the body's rhythms rather than the fixed self.",
+      "not": "Not emotion as feeling. The Moon describes what is required, not what is felt.",
+      "provenance": "gloss",
+      "source_note": "Planetary significations are standard; the behavioural sentence is an interpretation.",
+      "match": {
+        "key_regex": "^astro\\.moon\\.(sign|house)$"
+      }
+    },
+    {
+      "id": "mercury",
+      "kind": "planet",
+      "title": "Mercury",
+      "definition": "How thought is organised, spoken and traded.",
+      "lineage": "Hermes, the messenger; the planet never far from the Sun, which is why it was read as the Sun's interpreter rather than an independent force.",
+      "not": "Not intelligence. It describes the handling of information, not its quality.",
+      "provenance": "gloss",
+      "source_note": "Planetary significations are standard; the behavioural sentence is an interpretation.",
+      "match": {
+        "key_regex": "^astro\\.mercury\\.(sign|house)$"
+      }
+    },
+    {
+      "id": "venus",
+      "kind": "planet",
+      "title": "Venus",
+      "definition": "What is valued, desired, and how worth is assigned.",
+      "lineage": "Aphrodite; the lesser benefic in Hellenistic practice, and the only planet that rules two signs — a fact the tradition treated as meaningful.",
+      "not": "Not love. Love is one of the things value is assigned to.",
+      "provenance": "gloss",
+      "source_note": "Planetary significations are standard; the behavioural sentence is an interpretation.",
+      "match": {
+        "key_regex": "^astro\\.venus\\.(sign|house)$"
+      }
+    },
+    {
+      "id": "mars",
+      "kind": "planet",
+      "title": "Mars",
+      "definition": "How action starts, pushes and sustains effort.",
+      "lineage": "Ares; the lesser malefic, red and retrograde-prone. Its damage was read as heat and severance, not as aggression in the modern sense.",
+      "not": "Not anger. Anger is one output; the function is the capacity to act.",
+      "provenance": "gloss",
+      "source_note": "Planetary significations are standard; the behavioural sentence is an interpretation.",
+      "match": {
+        "key_regex": "^astro\\.mars\\.(sign|house)$"
+      }
+    },
+    {
+      "id": "jupiter",
+      "kind": "planet",
+      "title": "Jupiter",
+      "definition": "Where the account is enlarged, and what is believed.",
+      "lineage": "Zeus; the great benefic, the planet of the oath. Its abundance was measured in honour and protection before it was measured in luck.",
+      "not": "Not luck. The enlargement is a tendency, not a guarantee.",
+      "provenance": "gloss",
+      "source_note": "Planetary significations are standard; the behavioural sentence is an interpretation.",
+      "match": {
+        "key_regex": "^astro\\.jupiter\\.(sign|house)$"
+      }
+    },
+    {
+      "id": "saturn",
+      "kind": "planet",
+      "title": "Saturn",
+      "definition": "Where limits teach and the long apprenticeship is served.",
+      "lineage": "Kronos; the great malefic, the outermost planet of the ancient sky and therefore the boundary of the known. Its lessons were read as time and necessity.",
+      "not": "Not punishment. The limit is structural; what you do inside it is the variable.",
+      "provenance": "gloss",
+      "source_note": "Planetary significations are standard; the behavioural sentence is an interpretation.",
+      "match": {
+        "key_regex": "^astro\\.saturn\\.(sign|house)$"
+      }
+    },
+    {
+      "id": "uranus",
+      "kind": "planet",
+      "title": "Uranus",
+      "definition": "The break, the refusal, the sudden re-route.",
+      "lineage": "Discovered in 1781 by Herschel — the first planet found with a telescope. Its astrological role was invented in the following century, after the revolutions it seemed to announce.",
+      "not": "Not rebellion for its own sake. The break is what happens when a structure can no longer hold.",
+      "provenance": "gloss",
+      "source_note": "Planetary significations are standard; the behavioural sentence is an interpretation.",
+      "match": {
+        "key_regex": "^astro\\.uranus\\.(sign|house)$"
+      }
+    },
+    {
+      "id": "neptune",
+      "kind": "planet",
+      "title": "Neptune",
+      "definition": "The blur, the ideal, and what cannot be measured.",
+      "lineage": "Found in 1846, predicted by mathematics before it was seen — an irony the tradition has never stopped noting. Its readings are as recent as photography.",
+      "not": "Not spirituality. The fog is not the same thing as the light.",
+      "provenance": "gloss",
+      "source_note": "Planetary significations are standard; the behavioural sentence is an interpretation.",
+      "match": {
+        "key_regex": "^astro\\.neptune\\.(sign|house)$"
+      }
+    },
+    {
+      "id": "pluto",
+      "kind": "planet",
+      "title": "Pluto",
+      "definition": "The pressure that forces a rebuild.",
+      "lineage": "Found in 1930 and demoted from planet status in 2006. Astrology kept it; the demotion changed the astronomy and nothing else.",
+      "not": "Not death. It describes the pressure, not the outcome.",
+      "provenance": "gloss",
+      "source_note": "Planetary significations are standard; the behavioural sentence is an interpretation.",
+      "match": {
+        "key_regex": "^astro\\.pluto\\.(sign|house)$"
+      }
+    },
+    {
+      "id": "chiron",
+      "kind": "planet",
+      "title": "Chiron",
+      "definition": "The wound that becomes a competence.",
+      "lineage": "A centaur discovered in 1977, named for the teacher of heroes. The 'wounded healer' reading is late twentieth-century and has no ancient source.",
+      "not": "Not damage. The wound is only useful once it is taught.",
+      "provenance": "gloss",
+      "source_note": "Planetary significations are standard; the behavioural sentence is an interpretation.",
+      "match": {
+        "key_regex": "^astro\\.chiron\\.(sign|house)$"
+      }
+    },
+    {
+      "id": "true_north_lunar_node",
+      "kind": "planet",
+      "title": "The North Node",
+      "definition": "The direction that has to be grown into.",
+      "lineage": "A calculated point, not a body: where the Moon's orbit crosses the ecliptic. Vedic practice personified the nodes as Rahu and Ketu; the modern growth reading is a twentieth-century addition.",
+      "not": "Not destiny. It is a heading, not a guarantee of arrival.",
+      "provenance": "gloss",
+      "source_note": "Planetary significations are standard; the behavioural sentence is an interpretation.",
+      "match": {
+        "key_regex": "^astro\\.true_north_lunar_node\\.(sign|house)$"
+      }
+    },
+    {
+      "id": "mean_lilith",
+      "kind": "planet",
+      "title": "Lilith (Black Moon)",
+      "definition": "The refusal to be tamed, what will not comply.",
+      "lineage": "Not a body either: the lunar apogee, the Moon's furthest point from Earth. An asteroid named Lilith also exists, and the two are routinely confused.",
+      "not": "Not the asteroid. This is a geometrical point, not a rock.",
+      "provenance": "gloss",
+      "source_note": "Planetary significations are standard; the behavioural sentence is an interpretation.",
+      "match": {
+        "key_regex": "^astro\\.mean_lilith\\.(sign|house)$"
+      }
+    },
+    {
+      "id": "head",
+      "kind": "centre",
+      "title": "The Head centre",
+      "definition": "Pressure to think: questions that arrive uninvited.",
+      "lineage": "One of nine centres in Human Design, drawn from the chakra map but deliberately not the same thing. Ra Uru Hu's system places it at the top of the bodygraph, above the Ajna.",
+      "not": "Not a chakra. The centres are defined by gates and channels, not by subtle bodies.",
+      "provenance": "gloss",
+      "source_note": "System term; description follows standard Human Design teaching, unsourced.",
+      "match": {
+        "key": "hd.center.head"
+      }
+    },
+    {
+      "id": "ajna",
+      "kind": "centre",
+      "title": "The Ajna centre",
+      "definition": "How the mind holds a view and processes it.",
+      "lineage": "The second centre, paired with the Head. Defined means a fixed way of thinking; open means it takes the room's shape.",
+      "not": "Not intelligence. Processing style, not capacity.",
+      "provenance": "gloss",
+      "source_note": "System term; description follows standard Human Design teaching, unsourced.",
+      "match": {
+        "key": "hd.center.ajna"
+      }
+    },
+    {
+      "id": "throat",
+      "kind": "centre",
+      "title": "The Throat centre",
+      "definition": "The fixed way of speaking and acting out.",
+      "lineage": "The centre of manifestation in the bodygraph: everything below either reaches it or does not, which is what produces the four types.",
+      "not": "Not communication skill. It is the manner, not the merit.",
+      "provenance": "gloss",
+      "source_note": "System term; description follows standard Human Design teaching, unsourced.",
+      "match": {
+        "key": "hd.center.throat"
+      }
+    },
+    {
+      "id": "self",
+      "kind": "centre",
+      "title": "The G centre",
+      "definition": "Identity, direction, and the sense of a self that stays.",
+      "lineage": "Called the G centre in Human Design; the 'self' here is a directional organ, not a personality.",
+      "not": "Not the ego. The Heart centre handles worth; this one handles direction.",
+      "provenance": "gloss",
+      "source_note": "System term; description follows standard Human Design teaching, unsourced.",
+      "match": {
+        "key": "hd.center.self"
+      }
+    },
+    {
+      "id": "sacral",
+      "kind": "centre",
+      "title": "The Sacral centre",
+      "definition": "Sustainable work energy that switches on in response.",
+      "lineage": "The centre that defines Generators. Its response is a sound or a lack of one, not a thought.",
+      "not": "Not stamina. It is an engine that idles until something is asked of it.",
+      "provenance": "gloss",
+      "source_note": "System term; description follows standard Human Design teaching, unsourced.",
+      "match": {
+        "key": "hd.center.sacral"
+      }
+    },
+    {
+      "id": "solar_plexus",
+      "kind": "centre",
+      "title": "The Solar Plexus centre",
+      "definition": "A fixed emotional wave with its own timing.",
+      "lineage": "The centre behind Emotional authority; defined means the wave is yours and it must be ridden out.",
+      "not": "Not moodiness. The wave has a period, and the period is the point.",
+      "provenance": "gloss",
+      "source_note": "System term; description follows standard Human Design teaching, unsourced.",
+      "match": {
+        "key": "hd.center.solar_plexus"
+      }
+    },
+    {
+      "id": "spleen",
+      "kind": "centre",
+      "title": "The Spleen centre",
+      "definition": "A fixed instinct for what is safe.",
+      "lineage": "The oldest awareness in the system — survival, in the quiet present tense. Its knowing does not repeat.",
+      "not": "Not intuition as a feeling. It is a split-second reading, gone if argued with.",
+      "provenance": "gloss",
+      "source_note": "System term; description follows standard Human Design teaching, unsourced.",
+      "match": {
+        "key": "hd.center.spleen"
+      }
+    },
+    {
+      "id": "heart",
+      "kind": "centre",
+      "title": "The Heart centre",
+      "definition": "Will and the sense of worth.",
+      "lineage": "Called the Ego centre in earlier HD material; it governs promises and the energy to keep them.",
+      "not": "Not self-esteem. It measures what has actually been promised.",
+      "provenance": "gloss",
+      "source_note": "System term; description follows standard Human Design teaching, unsourced.",
+      "match": {
+        "key": "hd.center.heart"
+      }
+    },
+    {
+      "id": "root",
+      "kind": "centre",
+      "title": "The Root centre",
+      "definition": "Pressure to act under stress.",
+      "lineage": "The bottom of the bodygraph, driving the motors above it. Its pressure is adrenaline, not urgency about anything in particular.",
+      "not": "Not stress itself. The pressure is constant; the stress is what you do with it.",
+      "provenance": "gloss",
+      "source_note": "System term; description follows standard Human Design teaching, unsourced.",
+      "match": {
+        "key": "hd.center.root"
+      }
+    },
+    {
+      "id": "manifesting-generator",
+      "kind": "type",
+      "title": "Manifesting Generator",
+      "definition": "Sacral energy with a fast route to action: responds, then moves and explains afterwards.",
+      "lineage": "One of five types in Human Design, defined by which centres connect. The vocabulary is Ra Uru Hu's.",
+      "not": "Not a Generator who is impatient. The route to the Throat is defined.",
+      "provenance": "gloss",
+      "source_note": "System term; summarised from standard HD teaching.",
+      "match": {
+        "key": "hd.type",
+        "value": "Manifesting Generator"
+      }
+    },
+    {
+      "id": "projector",
+      "kind": "type",
+      "title": "Projector",
+      "definition": "Sees the other clearly and needs an invitation before guiding.",
+      "lineage": "One of five types in Human Design, defined by which centres connect. The vocabulary is Ra Uru Hu's.",
+      "not": "Not passive. It is the invitation that is required, not the insight.",
+      "provenance": "gloss",
+      "source_note": "System term; summarised from standard HD teaching.",
+      "match": {
+        "key": "hd.type",
+        "value": "Projector"
+      }
+    },
+    {
+      "id": "manifestor",
+      "kind": "type",
+      "title": "Manifestor",
+      "definition": "Initiates without waiting; built to inform first, not to ask.",
+      "lineage": "One of five types in Human Design, defined by which centres connect. The vocabulary is Ra Uru Hu's.",
+      "not": "Not a leader by default. Informing is the whole discipline.",
+      "provenance": "gloss",
+      "source_note": "System term; summarised from standard HD teaching.",
+      "match": {
+        "key": "hd.type",
+        "value": "Manifestor"
+      }
+    },
+    {
+      "id": "reflector",
+      "kind": "type",
+      "title": "Reflector",
+      "definition": "No defined centre: samples the room and mirrors it back.",
+      "lineage": "One of five types in Human Design, defined by which centres connect. The vocabulary is Ra Uru Hu's.",
+      "not": "Not empty. It is a consistent sampler, not an absent self.",
+      "provenance": "gloss",
+      "source_note": "System term; summarised from standard HD teaching.",
+      "match": {
+        "key": "hd.type",
+        "value": "Reflector"
+      }
+    },
+    {
+      "id": "authority-sacral",
+      "kind": "authority",
+      "title": "Sacral authority",
+      "definition": "The gut answers immediately with sound or no sound.",
+      "lineage": "An authority in Human Design is assigned by which defined centre sits closest to the decision. The hierarchy is Ra Uru Hu's.",
+      "not": "Not instinct. It is the engine's yes, not the body's warning.",
+      "provenance": "gloss",
+      "source_note": "System term; summarised from standard HD teaching.",
+      "match": {
+        "key": "hd.authority",
+        "value": "Sacral"
+      }
+    },
+    {
+      "id": "authority-splenic",
+      "kind": "authority",
+      "title": "Splenic authority",
+      "definition": "A quiet instant knowing that does not repeat.",
+      "lineage": "An authority in Human Design is assigned by which defined centre sits closest to the decision. The hierarchy is Ra Uru Hu's.",
+      "not": "Not a hunch you can revisit. It is gone once argued with.",
+      "provenance": "gloss",
+      "source_note": "System term; summarised from standard HD teaching.",
+      "match": {
+        "key": "hd.authority",
+        "value": "Splenic"
+      }
+    },
+    {
+      "id": "authority-ego",
+      "kind": "authority",
+      "title": "Ego authority",
+      "definition": "The heart must actually want the thing; commitment is the test.",
+      "lineage": "An authority in Human Design is assigned by which defined centre sits closest to the decision. The hierarchy is Ra Uru Hu's.",
+      "not": "Not enthusiasm. Wanting survives the cost.",
+      "provenance": "gloss",
+      "source_note": "System term; summarised from standard HD teaching.",
+      "match": {
+        "key": "hd.authority",
+        "value": "Ego"
+      }
+    },
+    {
+      "id": "authority-self-projected",
+      "kind": "authority",
+      "title": "Self-Projected authority",
+      "definition": "Truth is heard in your own voice, spoken to the right listener.",
+      "lineage": "An authority in Human Design is assigned by which defined centre sits closest to the decision. The hierarchy is Ra Uru Hu's.",
+      "not": "Not talking to yourself. The listener is part of the mechanism.",
+      "provenance": "gloss",
+      "source_note": "System term; summarised from standard HD teaching.",
+      "match": {
+        "key": "hd.authority",
+        "value": "Self-Projected"
+      }
+    },
+    {
+      "id": "authority-mental-outer",
+      "kind": "authority",
+      "title": "Mental/Outer authority",
+      "definition": "No inner authority: decisions come from talking with trusted others over time.",
+      "lineage": "An authority in Human Design is assigned by which defined centre sits closest to the decision. The hierarchy is Ra Uru Hu's.",
+      "not": "Not indecision. The outside is the correct instrument here.",
+      "provenance": "gloss",
+      "source_note": "System term; summarised from standard HD teaching.",
+      "match": {
+        "key": "hd.authority",
+        "value": "Mental/Outer"
+      }
+    },
+    {
+      "id": "wood",
+      "kind": "element",
+      "title": "Wood",
+      "definition": "Growth, direction, the will to extend outward.",
+      "lineage": "One of the five phases (wuxing), a cycle of generation and control rather than four material substances.",
+      "not": "Not trees. It is a phase of movement, not a material.",
+      "provenance": "gloss",
+      "source_note": "The wuxing cycle is classical; the behavioural sentence is an interpretation.",
+      "match": {
+        "key": "bazi.element.wood"
+      }
+    },
+    {
+      "id": "fire",
+      "kind": "element",
+      "title": "Fire",
+      "definition": "Heat, visibility, what rises and wants to be seen.",
+      "lineage": "The phase of maximum expansion in the wuxing cycle, generated by Wood and generating Earth.",
+      "not": "Not passion. Visibility is the function.",
+      "provenance": "gloss",
+      "source_note": "The wuxing cycle is classical; the behavioural sentence is an interpretation.",
+      "match": {
+        "key": "bazi.element.fire"
+      }
+    },
+    {
+      "id": "earth",
+      "kind": "element",
+      "title": "Earth",
+      "definition": "The centre, digestion, what holds and settles.",
+      "lineage": "The phase at the pivot of the cycle, the ground in which the other four turn.",
+      "not": "Not stability as a trait. It is the axis everything rotates around.",
+      "provenance": "gloss",
+      "source_note": "The wuxing cycle is classical; the behavioural sentence is an interpretation.",
+      "match": {
+        "key": "bazi.element.earth"
+      }
+    },
+    {
+      "id": "metal",
+      "kind": "element",
+      "title": "Metal",
+      "definition": "Refinement, cutting away, the edge that decides.",
+      "lineage": "The phase of contraction, generated by Earth and generating Water. In Chinese medicine it governs the lungs and the boundary of the body.",
+      "not": "Not coldness. It is what removes what does not belong.",
+      "provenance": "gloss",
+      "source_note": "The wuxing cycle is classical; the behavioural sentence is an interpretation.",
+      "match": {
+        "key": "bazi.element.metal"
+      }
+    },
+    {
+      "id": "water",
+      "kind": "element",
+      "title": "Water",
+      "definition": "Depth, flow, what moves under and through.",
+      "lineage": "The phase of maximum stillness, the end of the cycle that seeds the next Wood.",
+      "not": "Not emotion. Depth and movement, not feeling.",
+      "provenance": "gloss",
+      "source_note": "The wuxing cycle is classical; the behavioural sentence is an interpretation.",
+      "match": {
+        "key": "bazi.element.water"
+      }
+    },
+    {
+      "id": "number-1",
+      "kind": "number",
+      "title": "Number 1",
+      "definition": "Initiative: the thing starts because you start it.",
+      "lineage": "In Pythagorean number theory the monad is the source from which all number proceeds — unity, not ego. The reading here follows modern numerology, which revived these ideas in the nineteenth century.",
+      "not": "Not a personality label. The number describes a function the life keeps returning to.",
+      "provenance": "gloss",
+      "source_note": "Modern numerology; the classical number theory behind it is cited, the reading is not.",
+      "match": {
+        "key_prefix": "num.",
+        "value": "1"
+      }
+    },
+    {
+      "id": "number-2",
+      "kind": "number",
+      "title": "Number 2",
+      "definition": "Relation: the work happens between people, not alone.",
+      "lineage": "The dyad is the first division, and in Pythagorean thought the first departure from unity. The reading here follows modern numerology, which revived these ideas in the nineteenth century.",
+      "not": "Not a personality label. The number describes a function the life keeps returning to.",
+      "provenance": "gloss",
+      "source_note": "Modern numerology; the classical number theory behind it is cited, the reading is not.",
+      "match": {
+        "key_prefix": "num.",
+        "value": "2"
+      }
+    },
+    {
+      "id": "number-3",
+      "kind": "number",
+      "title": "Number 3",
+      "definition": "Expression: making the inner thing visible and audible.",
+      "lineage": "The triad is the first complete shape — beginning, middle, end — and the first number with a centre. The reading here follows modern numerology, which revived these ideas in the nineteenth century.",
+      "not": "Not a personality label. The number describes a function the life keeps returning to.",
+      "provenance": "gloss",
+      "source_note": "Modern numerology; the classical number theory behind it is cited, the reading is not.",
+      "match": {
+        "key_prefix": "num.",
+        "value": "3"
+      }
+    },
+    {
+      "id": "number-4",
+      "kind": "number",
+      "title": "Number 4",
+      "definition": "Structure: the frame that makes the rest stand.",
+      "lineage": "The tetrad: the first square, the four elements, the number Pythagoreans swore by. The reading here follows modern numerology, which revived these ideas in the nineteenth century.",
+      "not": "Not a personality label. The number describes a function the life keeps returning to.",
+      "provenance": "gloss",
+      "source_note": "Modern numerology; the classical number theory behind it is cited, the reading is not.",
+      "match": {
+        "key_prefix": "num.",
+        "value": "4"
+      }
+    },
+    {
+      "id": "number-5",
+      "kind": "number",
+      "title": "Number 5",
+      "definition": "Movement: change as the method, not the interruption.",
+      "lineage": "The pentad, the number of the human figure with limbs spread, and of the senses. The reading here follows modern numerology, which revived these ideas in the nineteenth century.",
+      "not": "Not a personality label. The number describes a function the life keeps returning to.",
+      "provenance": "gloss",
+      "source_note": "Modern numerology; the classical number theory behind it is cited, the reading is not.",
+      "match": {
+        "key_prefix": "num.",
+        "value": "5"
+      }
+    },
+    {
+      "id": "number-6",
+      "kind": "number",
+      "title": "Number 6",
+      "definition": "Care: responsibility taken for what is close.",
+      "lineage": "The hexad: the first perfect number, and the shape of the hexagon that underlies the sextile. The reading here follows modern numerology, which revived these ideas in the nineteenth century.",
+      "not": "Not a personality label. The number describes a function the life keeps returning to.",
+      "provenance": "gloss",
+      "source_note": "Modern numerology; the classical number theory behind it is cited, the reading is not.",
+      "match": {
+        "key_prefix": "num.",
+        "value": "6"
+      }
+    },
+    {
+      "id": "number-7",
+      "kind": "number",
+      "title": "Number 7",
+      "definition": "Inquiry: the long question that does not resolve cheaply.",
+      "lineage": "The heptad, the only number under ten that divides neither the circle nor the decad — which is why it is read as stand-alone. The reading here follows modern numerology, which revived these ideas in the nineteenth century.",
+      "not": "Not a personality label. The number describes a function the life keeps returning to.",
+      "provenance": "gloss",
+      "source_note": "Modern numerology; the classical number theory behind it is cited, the reading is not.",
+      "match": {
+        "key_prefix": "num.",
+        "value": "7"
+      }
+    },
+    {
+      "id": "number-8",
+      "kind": "number",
+      "title": "Number 8",
+      "definition": "Consequence: building, administering, deciding what a cost is worth.",
+      "lineage": "The octad: the first cube, and the number of the ogdoad in Egyptian cosmology. The reading here follows modern numerology, which revived these ideas in the nineteenth century.",
+      "not": "Not a personality label. The number describes a function the life keeps returning to.",
+      "provenance": "gloss",
+      "source_note": "Modern numerology; the classical number theory behind it is cited, the reading is not.",
+      "match": {
+        "key_prefix": "num.",
+        "value": "8"
+      }
+    },
+    {
+      "id": "number-9",
+      "kind": "number",
+      "title": "Number 9",
+      "definition": "Completion: holding the whole and letting it go.",
+      "lineage": "The ennead closes the single digits; in Pythagorean practice it was the horizon before the return to one. The reading here follows modern numerology, which revived these ideas in the nineteenth century.",
+      "not": "Not a personality label. The number describes a function the life keeps returning to.",
+      "provenance": "gloss",
+      "source_note": "Modern numerology; the classical number theory behind it is cited, the reading is not.",
+      "match": {
+        "key_prefix": "num.",
+        "value": "9"
+      }
+    },
+    {
+      "id": "arcana-1",
+      "kind": "arcana",
+      "title": "1 · The Magician",
+      "definition": "The will to begin, with the tools already in hand.",
+      "lineage": "The first trump of the tarot trumps that appeared in fifteenth-century Italy; the juggler of the older cards became the magician when the deck was re-read as a symbolic system in the eighteenth century.",
+      "not": "Not manifestation. Beginning is the act; the result is not the card's business.",
+      "provenance": "gloss",
+      "source_note": "Card imagery and tarot history are standard; the reading follows the modern Matrix of Destiny, not the tarot's own tradition",
+      "match": {
+        "key_prefix": "matrix.",
+        "value": "1"
+      }
+    },
+    {
+      "id": "arcana-2",
+      "kind": "arcana",
+      "title": "2 · The High Priestess",
+      "definition": "Knowledge kept back and trusted without proof.",
+      "lineage": "The Popess of the earliest decks — a figure the Church disliked — later read as the keeper of the veil. Her book is closed on purpose.",
+      "not": "Not secrecy. What is withheld here is not hidden from you; it is not yet sayable.",
+      "provenance": "gloss",
+      "source_note": "Card imagery and tarot history are standard; the reading follows the modern Matrix of Destiny, not the tarot's own tradition",
+      "match": {
+        "key_prefix": "matrix.",
+        "value": "2"
+      }
+    },
+    {
+      "id": "arcana-3",
+      "kind": "arcana",
+      "title": "3 · The Empress",
+      "definition": "Growth that comes from care and material abundance.",
+      "lineage": "The consort figure of the old decks, given the earth and its produce. She is the first card that is entirely about having rather than doing.",
+      "not": "Not fertility as a promise. The growth is what care produces, not what wishing does.",
+      "provenance": "gloss",
+      "source_note": "Card imagery and tarot history are standard; the reading follows the modern Matrix of Destiny, not the tarot's own tradition",
+      "match": {
+        "key_prefix": "matrix.",
+        "value": "3"
+      }
+    },
+    {
+      "id": "arcana-4",
+      "kind": "arcana",
+      "title": "4 · The Emperor",
+      "definition": "Structure, authority, and the frame that holds.",
+      "lineage": "The ruler of the deck's secular order, seated and armoured. In the oldest cards he is one of four rulers, not yet the single law.",
+      "not": "Not domination. The frame exists so that something can be built inside it.",
+      "provenance": "gloss",
+      "source_note": "Card imagery and tarot history are standard; the reading follows the modern Matrix of Destiny, not the tarot's own tradition",
+      "match": {
+        "key_prefix": "matrix.",
+        "value": "4"
+      }
+    },
+    {
+      "id": "arcana-5",
+      "kind": "arcana",
+      "title": "5 · The Hierophant",
+      "definition": "Inherited teaching: the rule that must be obeyed or replaced.",
+      "lineage": "The Pope of the Visconti decks, holding the keys. He represents transmission — what is handed down intact — and the cost of receiving it.",
+      "not": "Not dogma. The card is about the tradition's weight, not its truth.",
+      "provenance": "gloss",
+      "source_note": "Card imagery and tarot history are standard; the reading follows the modern Matrix of Destiny, not the tarot's own tradition",
+      "match": {
+        "key_prefix": "matrix.",
+        "value": "5"
+      }
+    },
+    {
+      "id": "arcana-6",
+      "kind": "arcana",
+      "title": "6 · The Lovers",
+      "definition": "The choice made between two goods.",
+      "lineage": "Two figures under a winged figure in the oldest cards; the Vulgate reading of a choice, not a romance, arrives with the moralising eighteenth-century decks.",
+      "not": "Not a couple. It is the moment of choosing, which is why the card is difficult.",
+      "provenance": "gloss",
+      "source_note": "Card imagery and tarot history are standard; the reading follows the modern Matrix of Destiny, not the tarot's own tradition",
+      "match": {
+        "key_prefix": "matrix.",
+        "value": "6"
+      }
+    },
+    {
+      "id": "arcana-7",
+      "kind": "arcana",
+      "title": "7 · The Chariot",
+      "definition": "Direction held by will against drift.",
+      "lineage": "The triumphal car of Renaissance pageantry. The driver does not control the horses by force; the card's whole difficulty is that they pull different ways.",
+      "not": "Not momentum. The direction is maintained, not given.",
+      "provenance": "gloss",
+      "source_note": "Card imagery and tarot history are standard; the reading follows the modern Matrix of Destiny, not the tarot's own tradition",
+      "match": {
+        "key_prefix": "matrix.",
+        "value": "7"
+      }
+    },
+    {
+      "id": "arcana-8",
+      "kind": "arcana",
+      "title": "8 · Strength",
+      "definition": "Force governed by patience.",
+      "lineage": "In the oldest decks a woman holds a lion's jaws. The numbering moved between 8 and 11 for centuries — Lévi swapped it with Justice to fit his own scheme.",
+      "not": "Not power. The card is about what force becomes when it waits.",
+      "provenance": "gloss",
+      "source_note": "Card imagery and tarot history are standard; the reading follows the modern Matrix of Destiny, not the tarot's own tradition",
+      "match": {
+        "key_prefix": "matrix.",
+        "value": "8"
+      }
+    },
+    {
+      "id": "arcana-9",
+      "kind": "arcana",
+      "title": "9 · The Hermit",
+      "definition": "Withdrawal to find the thing alone.",
+      "lineage": "The old man with the lamp, an image of time and counsel rather than solitude for its own sake. He carries the light outward, not inward.",
+      "not": "Not isolation. The withdrawal has a purpose and an end.",
+      "provenance": "gloss",
+      "source_note": "Card imagery and tarot history are standard; the reading follows the modern Matrix of Destiny, not the tarot's own tradition",
+      "match": {
+        "key_prefix": "matrix.",
+        "value": "9"
+      }
+    },
+    {
+      "id": "arcana-10",
+      "kind": "arcana",
+      "title": "10 · The Wheel of Fortune",
+      "definition": "Cycles turning beyond control.",
+      "lineage": "A medieval image of fortune's wheel, with figures rising and falling on the rim. It is the oldest card that is explicitly about change rather than a person.",
+      "not": "Not luck. The wheel turns whether or not anything is deserved.",
+      "provenance": "gloss",
+      "source_note": "Card imagery and tarot history are standard; the reading follows the modern Matrix of Destiny, not the tarot's own tradition",
+      "match": {
+        "key_prefix": "matrix.",
+        "value": "10"
+      }
+    },
+    {
+      "id": "arcana-11",
+      "kind": "arcana",
+      "title": "11 · Justice",
+      "definition": "Consequence, the account settled exactly.",
+      "lineage": "The cardinal virtue, sword and scales, from the same iconography as the sign Libra. Lévi renumbered her to 8; the decks have never fully agreed since.",
+      "not": "Not fairness as a feeling. The card is the settling, not the sense of it.",
+      "provenance": "gloss",
+      "source_note": "Card imagery and tarot history are standard; the reading follows the modern Matrix of Destiny, not the tarot's own tradition",
+      "match": {
+        "key_prefix": "matrix.",
+        "value": "11"
+      }
+    },
+    {
+      "id": "arcana-12",
+      "kind": "arcana",
+      "title": "12 · The Hanged Man",
+      "definition": "Suspension and the deliberate change of angle.",
+      "lineage": "A figure hung by one foot — an old punishment, and a punishment the Church applied to traitors. The composure of the face is what makes the card about method rather than suffering.",
+      "not": "Not martyrdom. The suspension is chosen; that is the whole point.",
+      "provenance": "gloss",
+      "source_note": "Card imagery and tarot history are standard; the reading follows the modern Matrix of Destiny, not the tarot's own tradition",
+      "match": {
+        "key_prefix": "matrix.",
+        "value": "12"
+      }
+    },
+    {
+      "id": "arcana-13",
+      "kind": "arcana",
+      "title": "13 · Death",
+      "definition": "The ending that is required.",
+      "lineage": "The skeleton with the scythe, mowing regardless of rank. In the older iconography it is the one card nobody escapes, which is why the deck puts it in the middle of the sequence.",
+      "not": "Not physical death. The card is the necessary end, of which death is one instance.",
+      "provenance": "gloss",
+      "source_note": "Card imagery and tarot history are standard; the reading follows the modern Matrix of Destiny, not the tarot's own tradition",
+      "match": {
+        "key_prefix": "matrix.",
+        "value": "13"
+      }
+    },
+    {
+      "id": "arcana-14",
+      "kind": "arcana",
+      "title": "14 · Temperance",
+      "definition": "Blending and the measured middle.",
+      "lineage": "The virtue of mixing in the right proportion — wine and water — from the same classical source as the sign Sagittarius's ruler.",
+      "not": "Not moderation as blandness. It is the technique of proportion, not the avoidance of extremes.",
+      "provenance": "gloss",
+      "source_note": "Card imagery and tarot history are standard; the reading follows the modern Matrix of Destiny, not the tarot's own tradition",
+      "match": {
+        "key_prefix": "matrix.",
+        "value": "14"
+      }
+    },
+    {
+      "id": "arcana-15",
+      "kind": "arcana",
+      "title": "15 · The Devil",
+      "definition": "Attachment: what binds and is enjoyed.",
+      "lineage": "The old card shows two figures chained to a pedestal, and the chains are loose. The pleasure is part of the mechanism.",
+      "not": "Not evil. The binding is chosen, which is why it can be chosen differently.",
+      "provenance": "gloss",
+      "source_note": "Card imagery and tarot history are standard; the reading follows the modern Matrix of Destiny, not the tarot's own tradition",
+      "match": {
+        "key_prefix": "matrix.",
+        "value": "15"
+      }
+    },
+    {
+      "id": "arcana-16",
+      "kind": "arcana",
+      "title": "16 · The Tower",
+      "definition": "Collapse that clears the ground.",
+      "lineage": "A tower struck by lightning, from the same medieval iconography as the fall of Babel. It is the only card in the sequence that arrives without warning.",
+      "not": "Not disaster. The card is about what the collapse makes possible, not the loss itself.",
+      "provenance": "gloss",
+      "source_note": "Card imagery and tarot history are standard; the reading follows the modern Matrix of Destiny, not the tarot's own tradition",
+      "match": {
+        "key_prefix": "matrix.",
+        "value": "16"
+      }
+    },
+    {
+      "id": "arcana-17",
+      "kind": "arcana",
+      "title": "17 · The Star",
+      "definition": "Hope after the collapse, and the long view.",
+      "lineage": "A figure pouring water under the stars, immediately after the Tower in the sequence. The hope is small and specific, not triumphant.",
+      "not": "Not optimism. It is what remains after the destruction, not a forecast of better.",
+      "provenance": "gloss",
+      "source_note": "Card imagery and tarot history are standard; the reading follows the modern Matrix of Destiny, not the tarot's own tradition",
+      "match": {
+        "key_prefix": "matrix.",
+        "value": "17"
+      }
+    },
+    {
+      "id": "arcana-18",
+      "kind": "arcana",
+      "title": "18 · The Moon",
+      "definition": "Fear, illusion, and the path at night.",
+      "lineage": "A moon with two dogs and a path between two towers — an old image of the road at night, where the danger is misperception rather than the dark itself.",
+      "not": "Not madness. The card is about what is misread, not what is broken.",
+      "provenance": "gloss",
+      "source_note": "Card imagery and tarot history are standard; the reading follows the modern Matrix of Destiny, not the tarot's own tradition",
+      "match": {
+        "key_prefix": "matrix.",
+        "value": "18"
+      }
+    },
+    {
+      "id": "arcana-19",
+      "kind": "arcana",
+      "title": "19 · The Sun",
+      "definition": "Clarity, visibility, and what can be seen plainly.",
+      "lineage": "The plainest card in the deck: a sun, a child, a wall, no ambiguity. Its ease is the point and also its difficulty.",
+      "not": "Not happiness. It is visibility; what is visible may still be unwelcome.",
+      "provenance": "gloss",
+      "source_note": "Card imagery and tarot history are standard; the reading follows the modern Matrix of Destiny, not the tarot's own tradition",
+      "match": {
+        "key_prefix": "matrix.",
+        "value": "19"
+      }
+    },
+    {
+      "id": "arcana-20",
+      "kind": "arcana",
+      "title": "20 · Judgement",
+      "definition": "The call that requires an answer.",
+      "lineage": "The angel and the rising figures, from the iconography of the last trump. The card is about being called, not about being judged fairly.",
+      "not": "Not the verdict. The moment is the summons.",
+      "provenance": "gloss",
+      "source_note": "Card imagery and tarot history are standard; the reading follows the modern Matrix of Destiny, not the tarot's own tradition",
+      "match": {
+        "key_prefix": "matrix.",
+        "value": "20"
+      }
+    },
+    {
+      "id": "arcana-21",
+      "kind": "arcana",
+      "title": "21 · The World",
+      "definition": "Completion, the closed circle.",
+      "lineage": "The last numbered trump: a figure in a wreath, the four creatures of the corners. The circle closes, which is why the deck then returns to the Fool.",
+      "not": "Not success. It is the end of one cycle, and there is another.",
+      "provenance": "gloss",
+      "source_note": "Card imagery and tarot history are standard; the reading follows the modern Matrix of Destiny, not the tarot's own tradition",
+      "match": {
+        "key_prefix": "matrix.",
+        "value": "21"
+      }
+    },
+    {
+      "id": "arcana-22",
+      "kind": "arcana",
+      "title": "22 · The Fool",
+      "definition": "The beginning with nothing guaranteed.",
+      "lineage": "The unnumbered card of the oldest decks — outside the sequence on purpose. Modern decks give it 0 or 22; the Matrix of Destiny treats it as the twenty-second arcana.",
+      "not": "Not stupidity. Nothing is packed, and the step is still taken.",
+      "provenance": "gloss",
+      "source_note": "Card imagery and tarot history are standard; the reading follows the modern Matrix of Destiny, not the tarot's own tradition",
+      "match": {
+        "key_prefix": "matrix.",
+        "value": "22"
+      }
+    },
+    {
+      "id": "asteroid-echo",
+      "kind": "point",
+      "title": "Echo",
+      "definition": "What repeats until it is heard.",
+      "lineage": "A nymph in Ovid who can only repeat what is said to her; the asteroid was found in 1860 and named for the figure, as nineteenth-century astronomers routinely did.",
+      "not": "Not repetition as a flaw. What is repeated here is what has not been answered.",
+      "provenance": "gloss",
+      "source_note": "Myth and discovery are standard; the astrological reading is a late twentieth-century practice",
+      "match": {
+        "key_prefix": "asteroid.echo"
+      }
+    },
+    {
+      "id": "asteroid-narcissus",
+      "kind": "point",
+      "title": "Narcissus",
+      "definition": "The image mistaken for the self.",
+      "lineage": "The youth who fell in love with his reflection; the asteroid is numbered 37117, a small body discovered in 2000. Its reading is entirely modern.",
+      "not": "Not vanity. The mistake is recognition, not pride.",
+      "provenance": "gloss",
+      "source_note": "Myth and discovery are standard; the astrological reading is a late twentieth-century practice",
+      "match": {
+        "key_prefix": "asteroid.narcissus"
+      }
+    },
+    {
+      "id": "asteroid-eros",
+      "kind": "point",
+      "title": "Eros",
+      "definition": "Desire and what it is willing to spend.",
+      "lineage": "The god of attraction; asteroid 433 was the first near-Earth object found with a telescope in 1898 and was visited by a spacecraft in 2001.",
+      "not": "Not love. Desire with a budget.",
+      "provenance": "gloss",
+      "source_note": "Myth and discovery are standard; the astrological reading is a late twentieth-century practice",
+      "match": {
+        "key_prefix": "asteroid.eros"
+      }
+    },
+    {
+      "id": "asteroid-psyche",
+      "kind": "point",
+      "title": "Psyche",
+      "definition": "The soul's material, shaped by what it loves.",
+      "lineage": "The mortal who married a god; asteroid 16 Psyche is a metal-rich body, which is a coincidence of naming and not a hint.",
+      "not": "Not the soul as a possession. It is what the loving does to it.",
+      "provenance": "gloss",
+      "source_note": "Myth and discovery are standard; the astrological reading is a late twentieth-century practice",
+      "match": {
+        "key_prefix": "asteroid.psyche"
+      }
+    },
+    {
+      "id": "asteroid-amor",
+      "kind": "point",
+      "title": "Amor",
+      "definition": "Devotion given without a contract.",
+      "lineage": "Cupid's Latin name; a small near-Earth asteroid discovered in 1932, named in the same ornamental tradition.",
+      "not": "Not romance. Devotion as an offering, not an exchange.",
+      "provenance": "gloss",
+      "source_note": "Myth and discovery are standard; the astrological reading is a late twentieth-century practice",
+      "match": {
+        "key_prefix": "asteroid.amor"
+      }
+    },
+    {
+      "id": "asteroid-sappho",
+      "kind": "point",
+      "title": "Sappho",
+      "definition": "The craft of language and of love.",
+      "lineage": "The poet of Lesbos; an asteroid found in 1864, when naming bodies after classical figures was standard practice.",
+      "not": "Not sentimentality. The card is about the making.",
+      "provenance": "gloss",
+      "source_note": "Myth and discovery are standard; the astrological reading is a late twentieth-century practice",
+      "match": {
+        "key_prefix": "asteroid.sappho"
+      }
+    },
+    {
+      "id": "asteroid-karma",
+      "kind": "point",
+      "title": "Karma",
+      "definition": "The loop of consequence.",
+      "lineage": "A Sanskrit term for action and its return, attached to a small main-belt asteroid in 1953 — a naming that would not happen today.",
+      "not": "Not punishment. A loop is a pattern, not a verdict.",
+      "provenance": "gloss",
+      "source_note": "Myth and discovery are standard; the astrological reading is a late twentieth-century practice",
+      "match": {
+        "key_prefix": "asteroid.karma"
+      }
+    },
+    {
+      "id": "asteroid-hygeia",
+      "kind": "point",
+      "title": "Hygieia",
+      "definition": "Health as a practice rather than an absence.",
+      "lineage": "The Greek goddess of health; asteroid 10, discovered in 1849, and one of the largest bodies in the belt.",
+      "not": "Not wellness. The practice is the subject, not the state.",
+      "provenance": "gloss",
+      "source_note": "Myth and discovery are standard; the astrological reading is a late twentieth-century practice",
+      "match": {
+        "key_prefix": "asteroid.hygeia"
+      }
+    },
+    {
+      "id": "asteroid-hekate",
+      "kind": "point",
+      "title": "Hekate",
+      "definition": "The crossroads and the choice made at night.",
+      "lineage": "The goddess of thresholds and of the moon's dark; asteroid 100, discovered in 1868.",
+      "not": "Not darkness. The point is the junction, not the gloom.",
+      "provenance": "gloss",
+      "source_note": "Myth and discovery are standard; the astrological reading is a late twentieth-century practice",
+      "match": {
+        "key_prefix": "asteroid.hekate"
+      }
+    },
+    {
+      "id": "asteroid-orpheus",
+      "kind": "point",
+      "title": "Orpheus",
+      "definition": "The song that can go down and come back.",
+      "lineage": "The musician who bargained with the underworld; asteroid 3361, discovered in 1982.",
+      "not": "Not grief. The card is about the return, which is what makes it costly.",
+      "provenance": "gloss",
+      "source_note": "Myth and discovery are standard; the astrological reading is a late twentieth-century practice",
+      "match": {
+        "key_prefix": "asteroid.orpheus"
+      }
+    },
+    {
+      "id": "asteroid-urania",
+      "kind": "point",
+      "title": "Urania",
+      "definition": "The order of the sky, pattern at scale.",
+      "lineage": "One of the nine Muses, the one for astronomy; asteroid 30, found in 1854.",
+      "not": "Not astrology. The card is about the pattern, not its interpretation.",
+      "provenance": "gloss",
+      "source_note": "Myth and discovery are standard; the astrological reading is a late twentieth-century practice",
+      "match": {
+        "key_prefix": "asteroid.urania"
+      }
+    },
+    {
+      "id": "asteroid-lucifer",
+      "kind": "point",
+      "title": "Lucifer",
+      "definition": "The light that insists on itself.",
+      "lineage": "The Latin name for the morning star, and a title before it was a name; asteroid 1930, discovered in 1964 and named with the older astronomical sense.",
+      "not": "Not evil. The insistence is the subject, and the fall is one outcome.",
+      "provenance": "gloss",
+      "source_note": "Myth and discovery are standard; the astrological reading is a late twentieth-century practice",
+      "match": {
+        "key_prefix": "asteroid.lucifer"
+      }
+    }
+  ]
+}

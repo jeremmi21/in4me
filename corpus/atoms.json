@@ -1,0 +1,883 @@
+{
+  "signs": {
+    "Ari": "starting before permission is given and testing the world by pushing it",
+    "Tau": "settling, keeping, and trusting only what has weight",
+    "Gem": "collecting and trading information, living in the exchange itself",
+    "Can": "protecting what is close, remembering everything, building shelter",
+    "Leo": "putting the self on show and needing it seen and received",
+    "Vir": "refining and correcting until the thing actually works",
+    "Lib": "weighing the relation, deciding late, needing the other side in the room",
+    "Sco": "going under the surface for what has not been handed over",
+    "Sag": "stretching toward meaning and the far account",
+    "Cap": "building slowly, planning in decades, refusing to be rushed",
+    "Aqu": "standing outside the room and redesigning it from there",
+    "Pis": "dissolving edges and taking in whatever is around"
+  },
+  "planets": {
+    "sun": "core identity and what the life is being made of",
+    "moon": "needs and mood; what soothes, what the body remembers",
+    "mercury": "how thought is organised and spoken",
+    "venus": "what is valued and desired, and how worth is assigned",
+    "mars": "how action starts, pushes, fights, and sustains effort",
+    "jupiter": "where the account is enlarged, and what is believed",
+    "saturn": "where limits teach and the long apprenticeship is served",
+    "uranus": "the break, the refusal, the sudden re-route",
+    "neptune": "the blur, the ideal, what cannot be measured",
+    "pluto": "the pressure that forces a rebuild",
+    "chiron": "the wound that becomes a competence",
+    "true_north_lunar_node": "the direction that has to be grown into",
+    "true_south_lunar_node": "the inherited habit that has to be released",
+    "mean_lilith": "the refusal to be tamed, what will not comply",
+    "white_moon": "the clean place that restores without cost",
+    "ceres": "how care is given and nurture is handled",
+    "pallas": "pattern recognition, strategy, and craft",
+    "juno": "what a partnership is required to be",
+    "vesta": "what is kept sacred and tended"
+  },
+  "houses": {
+    "1": "the self, the body, how you arrive in a room",
+    "2": "resources, money, what is actually yours",
+    "3": "speech, siblings, the near world and daily traffic",
+    "4": "home, roots, the private base nobody votes on",
+    "5": "play, creation, romance, children",
+    "6": "work, routine, health, service",
+    "7": "partnership and the contract with another person",
+    "8": "shared resources, death, what intimacy hides",
+    "9": "meaning, travel, belief, the far view",
+    "10": "public role, career, standing in the world",
+    "11": "networks, friends, the future being built",
+    "12": "retreat, what is not seen, the dissolution"
+  },
+  "house_names": [
+    "First",
+    "Second",
+    "Third",
+    "Fourth",
+    "Fifth",
+    "Sixth",
+    "Seventh",
+    "Eighth",
+    "Ninth",
+    "Tenth",
+    "Eleventh",
+    "Twelfth"
+  ],
+  "aspects": {
+    "conjunction": "fuse until they cannot be told apart",
+    "opposition": "pull to opposite ends and need a third position",
+    "trine": "flow without resistance, and therefore without friction to learn from",
+    "square": "obstruct until something is built to get past",
+    "sextile": "offer support that only counts if it is taken",
+    "quincunx": "cannot be reconciled and must be adjusted endlessly",
+    "semisextile": "sit adjacent and stay unaware of each other",
+    "semisquare": "grind against each other below the surface",
+    "sesquiquadrate": "repeat the same irritation until it is used"
+  },
+  "asteroids": {
+    "echo": "what repeats until it is heard",
+    "narcissus": "the image mistaken for the self",
+    "eros": "desire and what it is willing to spend",
+    "psyche": "the soul's material, shaped by what it loves",
+    "amor": "devotion given without a contract",
+    "sappho": "the craft of language and of love",
+    "karma": "the loop of consequence",
+    "hygeia": "health as a practice rather than an absence",
+    "hekate": "the crossroads and the choice made at night",
+    "orpheus": "the song that can go down and come back",
+    "urania": "the order of the sky, pattern at scale",
+    "lucifer": "the light that insists on itself"
+  },
+  "hd_types": {
+    "Generator": "Sacral energy that switches on in response. Strategy: wait to respond, then obey the gut yes or no. Initiating wastes the charge.",
+    "Manifesting Generator": "Sacral energy plus a fast route to action. Responds, then moves and explains afterwards; skipping a step costs more than taking it.",
+    "Projector": "Sees the other clearly and needs an invitation before guiding. Bitterness comes from advising where none was asked.",
+    "Manifestor": "Initiates without waiting and is built to inform first, not to ask. Anger comes from being blocked after acting.",
+    "Reflector": "No defined centre: samples the room and mirrors it back. Needs a lunar cycle to decide anything."
+  },
+  "hd_profiles": {
+    "5/2": "Five projects outward as the practical fixer and is judged for it; two needs long stretches alone and is pulled out by the right people asking. The trap is believing the projection.",
+    "5/1": "Five is projected onto as the fixer; one investigates before speaking and cannot bluff. The reputation must rest on real work.",
+    "6/2": "Six lives three phases: trial, detachment on the roof, then a return as an example. Two needs solitude and gets pulled out by invitation.",
+    "4/1": "Four moves through the existing network; one needs a solid foundation before trusting anyone with it.",
+    "1/3": "One investigates, three learns by collision. Authority comes from experiments that went wrong in public.",
+    "3/5": "Three discovers by trial, five gets projected onto as the answer. Failure is the method, not the accident."
+  },
+  "hd_authorities": {
+    "Emotional": "Clarity never arrives in the moment. Ride the wave to the other side before deciding; ask the same question twice on different days.",
+    "Sacral": "The gut answers immediately with sound or no sound. Any decision made in words is the wrong instrument.",
+    "Splenic": "A quiet instant knowing that does not repeat. First impression or nothing; talking about it dissolves it.",
+    "Ego": "The heart must actually want the thing. Commitment is the test, not enthusiasm.",
+    "Self-Projected": "Truth is heard in your own voice, spoken aloud to the right listener, not decided silently.",
+    "Mental/Outer": "No inner authority: decisions come from talking with trusted others over time, never alone and never fast."
+  },
+  "hd_definitions": {
+    "None": "No channels define a centre; every processing route is borrowed from the people around.",
+    "Single": "One continuous circuit: the whole bodygraph acts as one system, consistent and hard to surprise.",
+    "Split": "Two separate circuits that must find each other in other people before a decision closes.",
+    "Triple Split": "Three circuits: decisions need more than one person and more than one conversation.",
+    "Quad Split": "Four circuits; the most dependent on a specific mix of people to become decisive."
+  },
+  "hd_centers": {
+    "head": [
+      "Head",
+      "pressure to think, questions that arrive uninvited",
+      "takes in other people's questions and amplifies them"
+    ],
+    "ajna": [
+      "Ajna",
+      "how the mind holds a fixed view and processes it",
+      "stays open and flexible, seeing several ways at once"
+    ],
+    "throat": [
+      "Throat",
+      "the fixed way of speaking and acting out",
+      "speaks in borrowed voices and can surprise itself"
+    ],
+    "self": [
+      "Self",
+      "a fixed sense of direction and identity",
+      "takes on the direction of whoever is near"
+    ],
+    "sacral": [
+      "Sacral",
+      "sustainable work energy that responds",
+      "no consistent engine; rest must be scheduled, not earned"
+    ],
+    "root": [
+      "Root",
+      "a fixed pressure to act under stress",
+      "feels the pressure of others and can be rushed by it"
+    ],
+    "spleen": [
+      "Spleen",
+      "a fixed instinct for what is safe",
+      "health and fear are picked up from the environment"
+    ],
+    "solar_plexus": [
+      "Solar Plexus",
+      "a fixed emotional wave with its own timing",
+      "absorbs other people's emotions and amplifies them"
+    ],
+    "heart": [
+      "Heart",
+      "a fixed will and ego capacity",
+      "worth is measured against other people's promises"
+    ]
+  },
+  "arcana": {
+    "1": "Magician: the will to begin, tools already in hand",
+    "2": "High Priestess: knowledge kept back, trusted without proof",
+    "3": "Empress: growth that comes from care and material abundance",
+    "4": "Emperor: structure, authority, the frame that holds",
+    "5": "Hierophant: inherited teaching, the rule that must be obeyed or replaced",
+    "6": "Lovers: the choice made between two goods",
+    "7": "Chariot: direction held by will against drift",
+    "8": "Strength: force governed by patience",
+    "9": "Hermit: withdrawal to find the thing alone",
+    "10": "Wheel of Fortune: cycles turning beyond control",
+    "11": "Justice: consequence, the account settled exactly",
+    "12": "Hanged Man: suspension, the deliberate change of angle",
+    "13": "Death: the ending that is required",
+    "14": "Temperance: blending, the measured middle",
+    "15": "Devil: attachment, what binds and is enjoyed",
+    "16": "Tower: collapse that clears the ground",
+    "17": "Star: hope after the collapse, the long view",
+    "18": "Moon: fear, illusion, the path at night",
+    "19": "Sun: clarity, visibility, what can be seen plainly",
+    "20": "Judgement: the call that requires an answer",
+    "21": "World: completion, the closed circle",
+    "22": "Fool: the beginning with nothing guaranteed"
+  },
+  "matrix_positions": {
+    "left": "how the day-to-day self is built",
+    "top": "what is inherited and carried from the line behind",
+    "right": "what is owed and paid across the life",
+    "bottom": "the comfort zone the whole figure rests on",
+    "centre": "the ordinary life, the ground the reading stands on"
+  },
+  "numbers": {
+    "1": "initiative: the thing starts because you start it",
+    "2": "relation: the work happens between people, not alone",
+    "3": "expression: making the inner thing visible and audible",
+    "4": "structure: the boring frame that makes the rest stand",
+    "5": "movement: change as the method, not the interruption",
+    "6": "care: responsibility taken for what is close",
+    "7": "inquiry: the long question that does not resolve cheaply",
+    "8": "consequence: building, administering, deciding what a cost is worth",
+    "9": "completion: holding the whole and letting it go",
+    "11": "master 11: the signal received before it can be explained",
+    "22": "master 22: the builder's number, structure at scale",
+    "33": "master 33: teaching by carrying, service that costs"
+  },
+  "planet_core": {
+    "sun": "identity",
+    "moon": "need",
+    "mercury": "thinking",
+    "venus": "values",
+    "mars": "drive",
+    "jupiter": "expansion",
+    "saturn": "limit",
+    "uranus": "disruption",
+    "neptune": "the blur",
+    "pluto": "pressure",
+    "chiron": "the wound",
+    "true_north_lunar_node": "the new direction",
+    "true_south_lunar_node": "the old habit",
+    "mean_lilith": "refusal",
+    "white_moon": "restoration",
+    "ceres": "nurture",
+    "pallas": "strategy",
+    "juno": "partnership",
+    "vesta": "devotion"
+  },
+  "lines": {
+    "1": "Investigator: the foundation, research, authority that must be solid",
+    "2": "Hermit: natural talent that is called out by others, not self-promoted",
+    "3": "Martyr: trial and error, discovery by collision",
+    "4": "Opportunist: friendship and network, the influence that travels through people",
+    "5": "Heretic: projected onto as the practical answer, judged if it fails",
+    "6": "Role Model: three phases, objectivity, only trustworthy after the second"
+  },
+  "hd_bodies": {
+    "sun": "identity",
+    "earth": "grounding",
+    "nnode": "the shared direction",
+    "snode": "the released habit",
+    "moon": "needs",
+    "mercury": "thinking",
+    "venus": "values",
+    "mars": "drive",
+    "jupiter": "expansion",
+    "saturn": "limit",
+    "uranus": "disruption",
+    "neptune": "the blur",
+    "pluto": "pressure"
+  },
+  "hd_body_names": {
+    "sun": "Sun",
+    "earth": "Earth",
+    "nnode": "North Node",
+    "snode": "South Node",
+    "moon": "Moon",
+    "mercury": "Mercury",
+    "venus": "Venus",
+    "mars": "Mars",
+    "jupiter": "Jupiter",
+    "saturn": "Saturn",
+    "uranus": "Uranus",
+    "neptune": "Neptune",
+    "pluto": "Pluto"
+  },
+  "bazi_elements": {
+    "Wood": "growth, direction, the will to extend outward",
+    "Fire": "heat, visibility, what rises and wants to be seen",
+    "Earth": "the centre, digestion, what holds and settles",
+    "Metal": "refinement, cutting away, the edge that decides",
+    "Water": "depth, flow, what moves under and through"
+  },
+  "bazi_strength": {
+    "Strong": "more of your own element than the chart can use; output and control are the release valve",
+    "Balanced": "neither starved nor flooded; favour whatever keeps the flow smooth",
+    "Weak": "not enough support in the chart; resource and allies are the medicine"
+  },
+  "bazi_gods": {
+    "Friend": "equals and rivals, the same element facing the same way",
+    "Rob Wealth": "the same element that takes instead of sharing",
+    "Direct Resource": "nurture that arrives without a price",
+    "Indirect Resource": "knowledge from odd angles and intuition",
+    "Eating God": "output that feeds; ease in making things",
+    "Hurting Officer": "output that challenges authority",
+    "Direct Wealth": "what is earned steadily and kept",
+    "Indirect Wealth": "what arrives through opportunity rather than wage",
+    "Direct Officer": "legitimate structure and obligation",
+    "Seven Killings": "pressure that must be used, not obeyed"
+  },
+  "bazi_pillars": {
+    "year": "ancestry, the era you belong to",
+    "month": "career and the season you operate in",
+    "day": "yourself and the spouse",
+    "hour": "children and the later life"
+  },
+  "gates": {
+    "13": {
+      "name": "The Listener",
+      "behaviour": "collects other people's stories and holds them; trust is built by remembering what was said",
+      "tags": [
+        "intimacy",
+        "safety",
+        "memory"
+      ],
+      "classical": "Hexagram for Fellowship"
+    },
+    "16": {
+      "name": "Skills",
+      "behaviour": "enthusiasm for a craft, mastered by repetition until the body knows it",
+      "tags": [
+        "capability",
+        "work"
+      ],
+      "classical": "Hexagram for Enthusiasm"
+    },
+    "17": {
+      "name": "Opinions",
+      "behaviour": "forms a view and needs it tested in argument before it is trusted",
+      "tags": [
+        "mind",
+        "work"
+      ],
+      "classical": "Hexagram for Following"
+    },
+    "18": {
+      "name": "Correction",
+      "behaviour": "sees what is wrong with a structure and cannot leave it alone; judgement as a service",
+      "tags": [
+        "work",
+        "capability"
+      ],
+      "classical": "Hexagram for Work on the Decayed"
+    },
+    "19": {
+      "name": "Wanting",
+      "behaviour": "sensitive to what the people near you need, and wants to be needed in return",
+      "tags": [
+        "intimacy",
+        "safety",
+        "money"
+      ],
+      "classical": "Hexagram for Approach"
+    },
+    "24": {
+      "name": "Rationalisation",
+      "behaviour": "thinks in loops until the answer returns; stillness is the method, not idleness",
+      "tags": [
+        "mind"
+      ],
+      "classical": "Hexagram for Return"
+    },
+    "26": {
+      "name": "The Trickster",
+      "behaviour": "persuades and sells; memory used as leverage, the story bent to win the room",
+      "tags": [
+        "work",
+        "money",
+        "mind"
+      ],
+      "classical": "Hexagram for Great Taming"
+    },
+    "27": {
+      "name": "Caring",
+      "behaviour": "nourishes what is weaker without being asked; care offered before it is deserved",
+      "tags": [
+        "intimacy",
+        "safety",
+        "body"
+      ],
+      "classical": "Hexagram for Mouth Corners"
+    },
+    "28": {
+      "name": "The Fighter",
+      "behaviour": "needs a struggle worth having; purpose arrives through resisting something",
+      "tags": [
+        "meaning",
+        "capability"
+      ],
+      "classical": "Hexagram for Great Preponderance"
+    },
+    "29": {
+      "name": "Commitment",
+      "behaviour": "says yes and then has to live inside it; the abyss is what yes costs",
+      "tags": [
+        "intimacy",
+        "meaning"
+      ],
+      "classical": "Hexagram for the Abysmal Water"
+    },
+    "31": {
+      "name": "Influence",
+      "behaviour": "leads only once recognised; speaks and waits to be followed",
+      "tags": [
+        "work",
+        "capability"
+      ],
+      "classical": "Hexagram for Influence"
+    },
+    "37": {
+      "name": "Friendship",
+      "behaviour": "warmth with an unstated bargain: belonging in exchange for being counted on",
+      "tags": [
+        "intimacy",
+        "safety"
+      ],
+      "classical": "Hexagram for the Family"
+    },
+    "38": {
+      "name": "Opposition",
+      "behaviour": "fights for what is worth keeping; resistance is how meaning is found",
+      "tags": [
+        "meaning",
+        "capability"
+      ],
+      "classical": "Hexagram for Opposition"
+    },
+    "39": {
+      "name": "Provocation",
+      "behaviour": "pokes at mood to find out what is real underneath it",
+      "tags": [
+        "intimacy",
+        "vulnerability"
+      ],
+      "classical": "Hexagram for Obstruction"
+    },
+    "44": {
+      "name": "Alertness",
+      "behaviour": "reads the pattern of a person instantly and remembers how they behaved before",
+      "tags": [
+        "safety",
+        "intimacy",
+        "mind"
+      ],
+      "classical": "Hexagram for Coming to Meet"
+    },
+    "46": {
+      "name": "Determination",
+      "behaviour": "luck arrives through the body, not the plan; being physically present is the practice",
+      "tags": [
+        "body",
+        "vulnerability"
+      ],
+      "classical": "Hexagram for Pushing Upward"
+    },
+    "53": {
+      "name": "Beginnings",
+      "behaviour": "starts things and needs development; staying past the start is the work",
+      "tags": [
+        "work",
+        "capability"
+      ],
+      "classical": "Hexagram for Development"
+    },
+    "55": {
+      "name": "Abundance",
+      "behaviour": "emotional fullness that swings into melancholy; spirit moves in waves",
+      "tags": [
+        "vulnerability",
+        "meaning"
+      ],
+      "classical": "Hexagram for Abundance"
+    },
+    "58": {
+      "name": "Vitality",
+      "behaviour": "joy as a physical resource; energy returns when the work is actually enjoyed",
+      "tags": [
+        "body",
+        "energy"
+      ],
+      "classical": "Hexagram for the Joyous Lake"
+    },
+    "62": {
+      "name": "Detail",
+      "behaviour": "names and organises the small parts; arguments won by exactness",
+      "tags": [
+        "mind",
+        "work"
+      ],
+      "classical": "Hexagram for Small Preponderance"
+    },
+    "64": {
+      "name": "Confusion",
+      "behaviour": "holds too many possibilities at once until one resolves; not a fault, a pressure",
+      "tags": [
+        "mind",
+        "vulnerability"
+      ],
+      "classical": "Hexagram for Before Completion"
+    },
+    "1": {
+      "name": "Self-Expression",
+      "behaviour": "creates by expressing; needs the work to be seen to know it exists",
+      "tags": [
+        "capability",
+        "meaning"
+      ],
+      "classical": "Hexagram for the Creative Heaven"
+    },
+    "2": {
+      "name": "The Direction",
+      "behaviour": "holds a sense of where things are going and waits to be asked",
+      "tags": [
+        "meaning",
+        "mind"
+      ],
+      "classical": "Hexagram for the Receptive Earth"
+    },
+    "3": {
+      "name": "Ordering",
+      "behaviour": "brings order out of difficulty; the beginnings are messy on purpose",
+      "tags": [
+        "work",
+        "mind"
+      ],
+      "classical": "Hexagram for Difficulty at the Beginning"
+    },
+    "4": {
+      "name": "Answers",
+      "behaviour": "produces answers before the question is finished and cannot always say how",
+      "tags": [
+        "mind",
+        "capability"
+      ],
+      "classical": "Hexagram for Youthful Folly"
+    },
+    "5": {
+      "name": "Fixed Rhythms",
+      "behaviour": "needs the same timing every day; a broken routine costs more than it looks",
+      "tags": [
+        "body",
+        "energy"
+      ],
+      "classical": "Hexagram for Waiting"
+    },
+    "6": {
+      "name": "Friction",
+      "behaviour": "intimacy arrives through friction; the barrier is the way in, not the way out",
+      "tags": [
+        "intimacy",
+        "vulnerability"
+      ],
+      "classical": "Hexagram for Conflict"
+    },
+    "7": {
+      "name": "The Role of the Self",
+      "behaviour": "leads by being an example rather than by instruction; direction shown, not argued",
+      "tags": [
+        "work",
+        "meaning"
+      ],
+      "classical": "Hexagram for the Army"
+    },
+    "8": {
+      "name": "Contribution",
+      "behaviour": "holds things together by contributing style; the value is in the making, not the credit",
+      "tags": [
+        "capability",
+        "work"
+      ],
+      "classical": "Hexagram for Holding Together"
+    },
+    "9": {
+      "name": "Focus",
+      "behaviour": "concentrates on the small detail until it becomes the whole",
+      "tags": [
+        "mind",
+        "capability"
+      ],
+      "classical": "Hexagram for Small Taming"
+    },
+    "10": {
+      "name": "Love of Self",
+      "behaviour": "behaves as itself; the question is whether it likes what it does",
+      "tags": [
+        "intimacy",
+        "body"
+      ],
+      "classical": "Hexagram for Treading"
+    },
+    "11": {
+      "name": "Ideas",
+      "behaviour": "carries ideas that want to be shared; holding them in is the discomfort",
+      "tags": [
+        "mind",
+        "meaning"
+      ],
+      "classical": "Hexagram for Peace"
+    },
+    "12": {
+      "name": "Caution",
+      "behaviour": "articulates with care; the voice is social and it knows the room",
+      "tags": [
+        "intimacy",
+        "mind"
+      ],
+      "classical": "Hexagram for Standstill"
+    },
+    "14": {
+      "name": "Power Skills",
+      "behaviour": "works to empower; resources grow through doing, not through saving",
+      "tags": [
+        "money",
+        "capability"
+      ],
+      "classical": "Hexagram for Great Possession"
+    },
+    "15": {
+      "name": "Extremes",
+      "behaviour": "moves between extremes and finds its rhythm there; moderation is not the point",
+      "tags": [
+        "body",
+        "energy"
+      ],
+      "classical": "Hexagram for Modesty"
+    },
+    "20": {
+      "name": "The Now",
+      "behaviour": "presence in the moment; speaks what is true in this second, not later",
+      "tags": [
+        "mind",
+        "meaning"
+      ],
+      "classical": "Hexagram for Contemplation"
+    },
+    "21": {
+      "name": "The Hunter",
+      "behaviour": "controls resources by handling them directly; the ego wants the power to decide",
+      "tags": [
+        "money",
+        "work"
+      ],
+      "classical": "Hexagram for Biting Through"
+    },
+    "22": {
+      "name": "Grace",
+      "behaviour": "opens emotionally with grace; the mood decides who gets in",
+      "tags": [
+        "intimacy",
+        "vulnerability"
+      ],
+      "classical": "Hexagram for Grace"
+    },
+    "23": {
+      "name": "Assimilation",
+      "behaviour": "simplifies until the idea can be spoken; knowing arrives as a sentence",
+      "tags": [
+        "mind",
+        "meaning"
+      ],
+      "classical": "Hexagram for Splitting Apart"
+    },
+    "25": {
+      "name": "Innocence",
+      "behaviour": "loves without a strategy; the spirit does not calculate its giving",
+      "tags": [
+        "intimacy",
+        "vulnerability"
+      ],
+      "classical": "Hexagram for Innocence"
+    },
+    "30": {
+      "name": "Feelings",
+      "behaviour": "recognises feelings and names them; desire burns without a guarantee",
+      "tags": [
+        "vulnerability",
+        "meaning"
+      ],
+      "classical": "Hexagram for the Clinging Fire"
+    },
+    "32": {
+      "name": "Continuity",
+      "behaviour": "keeps things going past the point others stop; the fear is failing the duration",
+      "tags": [
+        "work",
+        "safety"
+      ],
+      "classical": "Hexagram for Duration"
+    },
+    "33": {
+      "name": "Privacy",
+      "behaviour": "withdraws to remember; retreat is how the past is processed",
+      "tags": [
+        "safety",
+        "memory"
+      ],
+      "classical": "Hexagram for Retreat"
+    },
+    "34": {
+      "name": "Power",
+      "behaviour": "spends sacred energy on what is actually worth it",
+      "tags": [
+        "energy",
+        "body"
+      ],
+      "classical": "Hexagram for Great Power"
+    },
+    "35": {
+      "name": "Progress",
+      "behaviour": "wants the change and the experience of it; restlessness is the engine",
+      "tags": [
+        "meaning",
+        "work"
+      ],
+      "classical": "Hexagram for Progress"
+    },
+    "36": {
+      "name": "Crisis",
+      "behaviour": "goes into the dark to find feeling; depth is reached through the crisis, not around it",
+      "tags": [
+        "vulnerability",
+        "intimacy"
+      ],
+      "classical": "Hexagram for Darkening of the Light"
+    },
+    "40": {
+      "name": "Deliverance",
+      "behaviour": "needs aloneness to provide; gives from a full tank, not an empty one",
+      "tags": [
+        "safety",
+        "work"
+      ],
+      "classical": "Hexagram for Deliverance"
+    },
+    "41": {
+      "name": "Contraction",
+      "behaviour": "starts the emotional wave with a fantasy; the pressure to feel comes before the reason",
+      "tags": [
+        "vulnerability",
+        "energy"
+      ],
+      "classical": "Hexagram for Decrease"
+    },
+    "42": {
+      "name": "Growth",
+      "behaviour": "completes cycles; endings are allowed, and growth depends on them",
+      "tags": [
+        "meaning",
+        "work"
+      ],
+      "classical": "Hexagram for Increase"
+    },
+    "43": {
+      "name": "Insight",
+      "behaviour": "breaks through with a mental leap and has to explain it afterwards",
+      "tags": [
+        "mind",
+        "meaning"
+      ],
+      "classical": "Hexagram for Breakthrough"
+    },
+    "45": {
+      "name": "The Gatherer",
+      "behaviour": "gathers and distributes; the resource belongs to the group once collected",
+      "tags": [
+        "money",
+        "safety"
+      ],
+      "classical": "Hexagram for Gathering Together"
+    },
+    "47": {
+      "name": "Realising",
+      "behaviour": "resolves the past by thinking it through; the answer comes after the fact",
+      "tags": [
+        "mind",
+        "memory"
+      ],
+      "classical": "Hexagram for Oppression"
+    },
+    "48": {
+      "name": "Depth",
+      "behaviour": "fears inadequacy and yet has the depth; the well is deeper than it looks",
+      "tags": [
+        "vulnerability",
+        "capability"
+      ],
+      "classical": "Hexagram for the Well"
+    },
+    "49": {
+      "name": "Principles",
+      "behaviour": "revolts on principle and rejects before accepting; the line is what matters",
+      "tags": [
+        "meaning",
+        "safety"
+      ],
+      "classical": "Hexagram for Revolution"
+    },
+    "50": {
+      "name": "Values",
+      "behaviour": "guardianship of what the group depends on; values are held, not argued",
+      "tags": [
+        "safety",
+        "meaning"
+      ],
+      "classical": "Hexagram for the Cauldron"
+    },
+    "51": {
+      "name": "Shock",
+      "behaviour": "moves through shock with courage; the start is a jolt and the recovery is the skill",
+      "tags": [
+        "vulnerability",
+        "capability"
+      ],
+      "classical": "Hexagram for the Arousing Thunder"
+    },
+    "52": {
+      "name": "Stillness",
+      "behaviour": "concentrates by not moving; forced action is the only real cost",
+      "tags": [
+        "body",
+        "mind"
+      ],
+      "classical": "Hexagram for the Keeping Still Mountain"
+    },
+    "54": {
+      "name": "Ambition",
+      "behaviour": "drives for transformation; ambition is aimed at changing the position, not holding it",
+      "tags": [
+        "work",
+        "money"
+      ],
+      "classical": "Hexagram for the Marrying Maiden"
+    },
+    "56": {
+      "name": "The Wanderer",
+      "behaviour": "stimulates through story; the telling is the way of moving through people",
+      "tags": [
+        "mind",
+        "meaning"
+      ],
+      "classical": "Hexagram for the Wanderer"
+    },
+    "57": {
+      "name": "The Gentle",
+      "behaviour": "penetrates with intuition; the knowing arrives quietly and is easy to dismiss",
+      "tags": [
+        "mind",
+        "safety"
+      ],
+      "classical": "Hexagram for the Gentle Wind"
+    },
+    "59": {
+      "name": "Sexuality",
+      "behaviour": "intimacy as a force; the gate of sexuality opens through reproduction and closeness alike",
+      "tags": [
+        "intimacy",
+        "vulnerability"
+      ],
+      "classical": "Hexagram for Dispersion"
+    },
+    "60": {
+      "name": "Acceptance",
+      "behaviour": "accepts limitation; the law is that some things cannot be changed, only used",
+      "tags": [
+        "safety",
+        "meaning"
+      ],
+      "classical": "Hexagram for Limitation"
+    },
+    "61": {
+      "name": "Mystery",
+      "behaviour": "presses on the unknowable; inner truth is a pressure, not a conclusion",
+      "tags": [
+        "meaning",
+        "mind"
+      ],
+      "classical": "Hexagram for Inner Truth"
+    },
+    "63": {
+      "name": "Doubt",
+      "behaviour": "doubts the answer after it is complete; the logic keeps testing what it already has",
+      "tags": [
+        "mind",
+        "vulnerability"
+      ],
+      "classical": "Hexagram for After Completion"
+    }
+  }
+}

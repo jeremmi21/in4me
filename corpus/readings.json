@@ -1,0 +1,132 @@
+{
+  "readings": [
+    {
+      "id": "work",
+      "title": "Work",
+      "kicker": "Sun, Mercury and Mars in Libra, tenth house · MC Libra · Saturn in the seventh",
+      "body": [
+        "Three of your planets sit in the tenth house — the Sun, Mercury and Mars — and all three are in Libra, with the Midheaven in Libra as well. Your public standing is not declared from the inside and then defended; it is assembled in rooms with other people, by weighing. That is not indecision, it is the method. You find out what you think about a job by hearing yourself explain it to someone whose judgement you respect, and the answer usually arrives mid-sentence.",
+        "Mars in Libra is the awkward placement in that stack: the drive to act arrives already balanced against consequences, so you rarely strike first and often strike late but accurately. The sixth house is Gemini, which means the daily texture of work is language — sorting, translating, putting information where someone can use it. Saturn is in Cancer in the seventh: the apprenticeship is served with people, and its lesson is protection without retreat. You learn by being responsible for someone, and the failure mode is withdrawing into a shell and calling it focus.",
+        "You are a Generator with Emotional authority, so the engine only runs in response. A role that must be initiated cold, sold to yourself first, will drain you no matter how good it looks on paper. In BaZi the month pillar is Gui–You with the Friend ten god: the career is built beside equals rather than under a patron, and it compounds slowly."
+      ],
+      "sources": [
+        "astro.sun.house",
+        "astro.mercury.house",
+        "astro.mars.house",
+        "astro.medium_coeli.sign",
+        "astro.house.6.cusp",
+        "astro.saturn.house",
+        "hd.type",
+        "hd.authority",
+        "bazi.pillar.month"
+      ]
+    },
+    {
+      "id": "partnership",
+      "title": "Partnership",
+      "kicker": "Cancer on the seventh cusp · Saturn there · Venus in Leo, eighth · Juno in Capricorn",
+      "body": [
+        "The seventh cusp is Cancer and Saturn sits on it. Partnership is therefore a long apprenticeship rather than an event: slow to start, protective once started, and allergic to being rushed. Cancer on that cusp means you are looking for shelter as much as company, and Saturn means you will test whether the shelter holds before you move in. People who mistake the caution for coldness rarely get past the test, and that filter is doing its job.",
+        "Venus is in Leo in the eighth, and Selena sits beside it. What is shared — money, body, the private interior — is where affection becomes warm, generous and slightly theatrical. You want to be seen in the intimate register, not just the public one. Juno in Capricorn in the first says what you require of a partner is the same thing you are required to be: reliable structure. Eros in Cancer in the seventh agrees; desire here wants safety first and heat second.",
+        "With Emotional authority, clarity about a person never comes in the moment. It comes after the wave has been ridden to the other side, which is why the same question gets asked twice on different days. The 5/2 profile adds a practical constraint: the two needs long stretches alone, so a partnership that cannot tolerate separate rooms will feel like an interruption rather than a home."
+      ],
+      "sources": [
+        "astro.house.7.cusp",
+        "astro.saturn.house",
+        "astro.venus.sign",
+        "astro.venus.house",
+        "astro.juno.sign",
+        "asteroid.eros",
+        "hd.authority",
+        "hd.profile"
+      ]
+    },
+    {
+      "id": "money",
+      "title": "Money",
+      "kicker": "Aquarius on the second · Neptune, Psyche and Echo there · Venus in Leo, eighth",
+      "body": [
+        "The second cusp is Aquarius and three points sit in that house — Neptune, Psyche and Echo. Money arrives through the unconventional route: networks, ideas, things that did not exist last year. It also arrives blurred. Neptune in the second is the classic signature of income that is hard to see clearly while it is happening, and Echo means the same lesson repeats until it is heard: value has to be named out loud, in a number, or it stays atmospheric.",
+        "The eighth is Leo, holding Venus and Selena. Shared resources and other people's money are warm territory for you, generous and visible — you are better at being trusted with pooled money than at hoarding your own. The risk is that generosity becomes the identity and nobody checks the ledger.",
+        "Life path 8 puts the whole question under the heading of consequence: what a cost is actually worth. In BaZi, Metal is your strongest element alongside Earth and it is listed as unfavourable — refinement and cutting are over-supplied, so the discipline is refusing to over-engineer a price. The matrix places the Lovers at the right, where what is owed and paid across a life is decided: money choices for you are relational choices, not arithmetic ones."
+      ],
+      "sources": [
+        "astro.house.2.cusp",
+        "astro.neptune.house",
+        "asteroid.psyche",
+        "asteroid.echo",
+        "astro.house.8.cusp",
+        "astro.venus.house",
+        "num.life_path",
+        "bazi.element.metal",
+        "matrix.right.arcana"
+      ]
+    },
+    {
+      "id": "body",
+      "title": "Body",
+      "kicker": "Capricorn rising · Moon in Taurus, fifth · Sacral and Spleen defined · Triple Split",
+      "body": [
+        "Capricorn on the Ascendant builds a body that runs on structure: sleep at the same hour, food at the same hour, effort in loads rather than bursts. Chiron and Hekate both sit in the first house, which puts the body's weak point and its threshold in the same place — the thing that hurts is also the thing that tells you where the limit is. Ignoring the signal is the only reliable way to get hurt here.",
+        "The Moon is in Taurus in the fifth. Needs are steady, sensual and slow: food that is actually food, touch, rhythm, and play that is not productive. Novelty is not rest for this Moon; repetition is. The fifth house means the body recovers through enjoyment rather than through discipline alone, which is worth remembering when the Capricorn rising suggests more discipline.",
+        "In Human Design the Sacral and Spleen are defined and the definition is Triple Split. Energy is real and responds to what is in front of it, but recovery must be scheduled rather than earned, and the Triple Split means the circuits close in the presence of specific people — some company charges you and some drains you, and the difference is not sentiment. In BaZi the day master is Yin Water, strong, with Wood, Fire and Earth favourable: movement, warmth and grounding are the medicine, and more Water or Metal is not."
+      ],
+      "sources": [
+        "astro.ascendant.sign",
+        "astro.chiron.house",
+        "asteroid.hekate",
+        "astro.moon.sign",
+        "astro.moon.house",
+        "hd.center.sacral",
+        "hd.center.spleen",
+        "hd.definition",
+        "bazi.day_master",
+        "bazi.favourable"
+      ]
+    },
+    {
+      "id": "mind",
+      "title": "Mind",
+      "kicker": "Mercury in Libra, tenth · Ajna defined, Head open · Uranus in Pisces, third",
+      "body": [
+        "Mercury is in Libra in the tenth, standing next to the Sun and Mars. Thinking is public and comparative: you do not know what you think until it has been said to someone and tested against their face. That is a strength in any room where decisions are made aloud, and a liability in rooms where silence is expected to mean agreement.",
+        "The Ajna is defined and the Head is open. Your mental processing is fixed and consistent — you will always reach a view the same way — while the questions themselves arrive from outside and press on you. Head open is why other people's problems feel urgent; Ajna defined is why you can actually resolve them. Uranus in Pisces in the third adds the useful interruption: sudden non-linear insight that arrives while doing something near at hand, not while concentrating.",
+        "Sappho in Gemini in the sixth makes language a craft rather than a talent, and Narcissus in Libra in the tenth is the warning attached to it: the public image is convincing enough that you can mistake it for the self. Echo in Aquarius in the second is the same warning in another key — repetition until the value is heard. The matrix puts the Wheel of Fortune at the top, where the inherited turning happens, and both expression and personality come out as 3: the mind's work is to make the inner thing visible without mistaking the making for the maker."
+      ],
+      "sources": [
+        "astro.mercury.sign",
+        "astro.mercury.house",
+        "hd.center.ajna",
+        "hd.center.head",
+        "astro.uranus.house",
+        "asteroid.sappho",
+        "asteroid.narcissus",
+        "asteroid.echo",
+        "matrix.top.arcana",
+        "num.expression"
+      ]
+    },
+    {
+      "id": "safety-in-intimacy",
+      "title": "Safety in intimacy",
+      "kicker": "Spleen defined · gates 27, 29, 19, 44, 39 · Venus and Selena in the eighth",
+      "body": [
+        "Safety for you is not a promise someone makes; it is an instinct that fires before the promise. The Spleen is defined, so the body registers a person as safe or not in the first seconds and never revises that reading politely. Gate 44 is in the unconscious south node: you remember exactly how someone behaved the first time, and you are right more often than the room wants to admit.",
+        "The eighth house holds Venus and Selena, which is where the private interior becomes visible. You do not want to be seen in general, you want to be seen accurately, by one person, in the register where money, body and history are actually shared. Gate 37 in the unconscious Uranus carries the bargain of friendship — warmth given with an unstated condition that you will be counted on — and Gate 19 in the unconscious Neptune wants to be needed, which is the softer version of the same fear.",
+        "Gate 27 in the north node is the instruction: care arrives before it is deserved, and the practice is to keep offering it while letting the Spleen veto the people it was not meant for. Gate 29 sits on Venus: yes is the thing you say, and then you have to live inside what yes cost. Gate 39 provokes the mood to find out what is underneath it — useful with people who can take it, expensive with people who cannot. Emotional authority means none of this resolves in the conversation. It resolves on the second day."
+      ],
+      "sources": [
+        "hd.center.spleen",
+        "hd.gate.d.snode",
+        "astro.venus.house",
+        "astro.white_moon.house",
+        "hd.gate.d.uranus",
+        "hd.gate.p.neptune",
+        "hd.gate.p.nnode",
+        "hd.gate.p.venus",
+        "hd.gate.d.sun",
+        "hd.authority"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+.venv/
+**/.venv/
+__pycache__/
+**/__pycache__/
+node_modules/
+**/node_modules/
+.venv/
+**/.venv/
+out/
+**/__pycache__/
+
+# Local tooling and non-release design notes
+.agents/
+.claude/
+*.tgz
+*.png
+.idea/
+.vscode/
+concepts_brief.md
+design_draft.md
+makeuicute-batmode-brief.md
+profile-encyclopedia-brief.md
+public-template-brief.md
+research.md
+skills-lock.json
+
+# Local profile and computed personal data
+birth.json
+kb.sqlite
+corpus/asteroids.json
+corpus/generated.jsonl
+out/
+*.sqlite
+*.sqlite3
+
+# Local environments and caches
